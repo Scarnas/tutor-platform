@@ -1,0 +1,68 @@
+{
+  "siteName": "TutorBase",
+  "skipToContent": "Pereiti prie turinio",
+  "loading": "Įkeliama",
+  "optional": "nebūtina",
+  "nav": {
+    "label": "Pagrindinė navigacija",
+    "howItWorks": "Kaip tai veikia",
+    "subjects": "Dalykai",
+    "tutors": "Korepetitoriai",
+    "pricing": "Kainos",
+    "faq": "DUK",
+    "login": "Prisijungti",
+    "account": "Paskyra",
+    "request": "Pateikti užklausą",
+    "openMenu": "Atidaryti meniu",
+    "closeMenu": "Uždaryti meniu",
+    "menuTitle": "Meniu",
+    "home": "TutorBase, pradžios puslapis",
+    "logout": "Atsijungti"
+  },
+  "footer": {
+    "label": "Poraštė",
+    "about": "Korepetitorių agentūra. Kiekvieną korepetitorių patikriname patys ir parenkame pagal mokinio klasę, dalyką ir tikslą.",
+    "service": "Paslauga",
+    "agency": "Agentūra",
+    "legal": "Teisinė informacija",
+    "becomeTutor": "Tapk korepetitoriumi",
+    "contact": "Kontaktai",
+    "privacy": "Privatumo politika",
+    "terms": "Paslaugų teikimo taisyklės",
+    "cookies": "Slapukų politika",
+    "copyright": "© {year} TutorBase"
+  },
+  "cookies": {
+    "title": "Slapukai",
+    "body": "Būtinieji slapukai reikalingi prisijungimui ir šiam pasirinkimui įsiminti. Jums sutikus, naudosime ir Meta (Facebook, Instagram) reklamos slapukus, kad matuotume reklamos rezultatus.",
+    "optionalIntro": "Šiuos slapukus įjungsime tik jums sutikus:",
+    "acknowledge": "Supratau",
+    "acceptSelected": "Išsaugoti pasirinkimą",
+    "rejectOptional": "Tik būtinieji",
+    "policyLink": "Slapukų politika",
+    "acceptAll": "Sutinku",
+    "categories": {
+      "marketing": "Reklamos slapukai (Meta Pixel)"
+    }
+  },
+  "pagination": {
+    "label": "Puslapiai",
+    "previous": "Ankstesnis",
+    "next": "Kitas",
+    "status": "{page} puslapis iš {total}"
+  },
+  "actions": {
+    "save": "Išsaugoti",
+    "saving": "Saugoma…",
+    "cancel": "Atšaukti",
+    "back": "Atgal",
+    "continue": "Tęsti",
+    "close": "Uždaryti",
+    "edit": "Keisti",
+    "delete": "Pašalinti",
+    "confirm": "Patvirtinti",
+    "send": "Siųsti",
+    "sending": "Siunčiama…",
+    "view": "Peržiūrėti"
+  }
+}

@@ -1,0 +1,9 @@
+# Caddy gets and renews the HTTPS certificates by itself once DNS points at this server.
+www.tutorbase.example {
+	redir https://tutorbase.example{uri} permanent
+}
+
+tutorbase.example {
+	encode zstd gzip
+	reverse_proxy web:3000
+}

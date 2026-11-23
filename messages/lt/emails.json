@@ -1,0 +1,148 @@
+{
+  "signature": "TutorBase korepetitorių agentūra. Į šį laišką galite atsakyti: jį perskaitys žmogus.",
+  "greeting": "Sveiki, {name},",
+  "details": {
+    "subject": "Dalykas",
+    "tutor": "Korepetitorius",
+    "student": "Mokinys",
+    "time": "Laikas",
+    "format": "Forma",
+    "price": "Kaina",
+    "amount": "Suma",
+    "number": "Numeris",
+    "paidAt": "Apmokėta",
+    "level": "Lygis",
+    "contact": "Kontaktinis asmuo",
+    "from": "Siuntėjas",
+    "email": "El. paštas"
+  },
+  "verify_email": {
+    "subject": "Patvirtinkite el. pašto adresą",
+    "heading": "Patvirtinkite el. pašto adresą",
+    "body": "Kad galėtumėte rezervuoti pamokas, patvirtinkite, kad šis adresas priklauso jums. Nuoroda galioja {hours} val.",
+    "action": "Patvirtinti adresą",
+    "footnote": "Jei TutorBase paskyros nekūrėte, šio laiško nepaisykite."
+  },
+  "password_reset": {
+    "subject": "Slaptažodžio keitimas",
+    "heading": "Naujas slaptažodis",
+    "body": "Gavome prašymą pakeisti jūsų TutorBase paskyros slaptažodį. Nuoroda galioja {minutes} min. ir ja galima pasinaudoti vieną kartą.",
+    "action": "Sukurti naują slaptažodį",
+    "footnote": "Jei slaptažodžio keisti neprašėte, nieko daryti nereikia. Jis liks toks pat."
+  },
+  "student_invite": {
+    "subject": "{guardianName} kviečia prisijungti prie TutorBase",
+    "heading": "Jūsų mokinio paskyra",
+    "body": "{guardianName} sukūrė jums mokinio paskyrą. Joje matysite savo pamokų tvarkaraštį ir korepetitoriaus pastabas po pamokų.",
+    "validity": "Kvietimas galioja {days} d.",
+    "action": "Susikurti slaptažodį"
+  },
+  "request_received": {
+    "subject": "Gavome jūsų užklausą",
+    "heading": "Užklausą gavome",
+    "body": "Gavome jūsų užklausą dėl {subject} pamokų ({level}).",
+    "next": "Per {days} darbo dienas ją peržiūrėsime ir parinksime korepetitorių. Tada atsiųsime laišką su jo profiliu ir nuoroda pamokos laikui pasirinkti.",
+    "footnote": "Jei norite ką nors patikslinti, tiesiog atsakykite į šį laišką."
+  },
+  "request_received_admin": {
+    "subject": "Nauja užklausa: {subject}, {level}",
+    "heading": "Nauja užklausa",
+    "body": "Svetainėje pateikta nauja užklausa.",
+    "action": "Atidaryti užklausą"
+  },
+  "tutor_matched": {
+    "subject": "Parinkome jums korepetitorių",
+    "heading": "Korepetitorius parinktas",
+    "body": "Jūsų užklausai dėl {subject} pamokų parinkome korepetitorių. Tai {tutorName}.",
+    "next": "Peržiūrėkite profilį ir pasirinkite jums tinkamą pirmosios pamokos laiką.",
+    "action": "Peržiūrėti ir pasirinkti laiką",
+    "footnote": "Jei šis korepetitorius netinka, atsakykite į laišką ir parinksime kitą."
+  },
+  "booking_confirmed": {
+    "subjectGuardian": "Pamoka patvirtinta: {date}",
+    "subjectTutor": "Nauja pamoka: {date}",
+    "heading": "Pamoka patvirtinta",
+    "bodyGuardian": "Pamoka užrezervuota ir apmokėta. Kalendoriaus įrašą rasite šio laiško priede.",
+    "bodyTutor": "Jums užrezervuota nauja pamoka. Kalendoriaus įrašą rasite šio laiško priede.",
+    "action": "Peržiūrėti pamoką",
+    "footnote": "Nemokamai atšaukti arba perkelti pamoką galima iki {deadline}.",
+    "icsSummary": "{lesson} (TutorBase)",
+    "icsDescriptionGuardian": "Korepetitorius: {tutorName}. Mokinys: {studentName}.",
+    "icsDescriptionTutor": "Mokinys: {studentName}."
+  },
+  "lesson_reminder": {
+    "subjectDay": "Primename: pamoka rytoj {time}",
+    "subjectHour": "Pamoka prasidės {time}",
+    "headingDay": "Pamoka rytoj",
+    "headingHour": "Pamoka netrukus",
+    "body": "Primename apie artėjančią {subject} pamoką.",
+    "action": "Peržiūrėti pamoką"
+  },
+  "lesson_cancelled": {
+    "subject": "Pamoka atšaukta: {date}",
+    "heading": "Pamoka atšaukta",
+    "byGuardian": "Pamoką atšaukė klientas.",
+    "byTutor": "Pamoką atšaukė korepetitorius. Atsiprašome už nepatogumus.",
+    "byAdmin": "Pamoką atšaukė agentūra. Atsiprašome už nepatogumus.",
+    "refundFull": "Grąžiname visą sumą: {amount}.",
+    "refundPartial": "Grąžiname {amount}. Vėlyvo atšaukimo mokestis: {fee}.",
+    "refundNone": "Pamoka atšaukta likus mažiau nei {hours} val. iki pradžios, todėl pagal taisykles mokestis negrąžinamas.",
+    "reason": "Priežastis: {reason}"
+  },
+  "lesson_rescheduled": {
+    "subject": "Pamoka perkelta: {date}",
+    "heading": "Pamoka perkelta",
+    "body": "Pamokos laikas pakeistas. Ankstesnis laikas: {previous}. Atnaujintą kalendoriaus įrašą rasite priede.",
+    "action": "Peržiūrėti pamoką"
+  },
+  "receipt": {
+    "subject": "Mokėjimo kvitas {number}",
+    "heading": "Mokėjimas gautas",
+    "bodyLesson": "Gavome mokėjimą už pamoką.",
+    "bodyPackage": "Gavome mokėjimą. Jūsų balansas papildytas {credit}.",
+    "action": "Atidaryti kvitą"
+  },
+  "application_received": {
+    "subject": "Gavome jūsų paraišką",
+    "heading": "Paraišką gavome",
+    "body": "Ačiū, kad norite dirbti su TutorBase. Paraišką peržiūrėsime ir apie sprendimą pranešime el. paštu.",
+    "next": "Kol laukiate, paskyroje galite papildyti profilį ir susidėlioti savaitės grafiką.",
+    "action": "Atidaryti paskyrą"
+  },
+  "application_received_admin": {
+    "subject": "Nauja korepetitoriaus paraiška",
+    "heading": "Nauja paraiška",
+    "body": "Pateikta nauja korepetitoriaus paraiška.",
+    "action": "Atidaryti paraišką"
+  },
+  "application_approved": {
+    "subject": "Jūsų paraiška patvirtinta",
+    "heading": "Sveikiname prisijungus",
+    "body": "Jūsų paraišką patvirtinome. Profilis nuo šiol matomas svetainėje, o klientai gali rezervuoti pamokas jūsų grafike nurodytu laiku.",
+    "next": "Patikrinkite, ar savaitės grafikas atitinka laiką, kuriuo iš tiesų galite dirbti.",
+    "action": "Atidaryti grafiką"
+  },
+  "application_rejected": {
+    "subject": "Sprendimas dėl jūsų paraiškos",
+    "heading": "Paraiškos šį kartą nepatvirtinome",
+    "body": "Ačiū už paraišką ir skirtą laiką. Šį kartą jos patvirtinti negalime.",
+    "reason": "Priežastis: {reason}",
+    "footnote": "Jei manote, kad įvyko klaida, atsakykite į šį laišką."
+  },
+  "contact_message": {
+    "subject": "Žinutė iš kontaktų formos",
+    "heading": "Žinutė iš kontaktų formos",
+    "body": "Atsakydami į šį laišką rašysite tiesiai siuntėjui."
+  },
+  "series_confirmed": {
+    "subjectGuardian": "{count, plural, one {Rezervuota # pamoka} few {Rezervuotos # pamokos} other {Rezervuota # pamokų}}",
+    "subjectTutor": "{count, plural, one {Nauja # pamoka} few {Naujos # pamokos} other {Naujų pamokų: #}}",
+    "heading": "{count, plural, one {Pamoka rezervuota} other {Pamokos rezervuotos}}",
+    "bodyGuardian": "Pamokos vyks kas savaitę tuo pačiu laiku. Visas jas rasite paskyroje, o prisegtas failas įtrauks jas į kalendorių.",
+    "bodyTutor": "Klientas rezervavo pamokas kas savaitę tuo pačiu laiku. Prisegtas failas įtrauks jas į kalendorių.",
+    "lesson": "{number} pamoka",
+    "total": "Iš viso sumokėta",
+    "action": "Peržiūrėti pamokas",
+    "footnote": "Kiekvieną pamoką galite nemokamai atšaukti arba perkelti atskirai, likus bent {hours} val. iki jos pradžios."
+  }
+}

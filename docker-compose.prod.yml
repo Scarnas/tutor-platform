@@ -1,0 +1,68 @@
+# Production stack for the VPS. Start or update it with:
+#   docker compose -f docker-compose.prod.yml up -d --build
+# Secrets come from .env next to this file (template: deploy/env.production.example).
+
+services:
+  postgres:
+    image: postgres:17-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: tutorbase
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
+      POSTGRES_DB: tutorbase
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U tutorbase -d tutorbase"]
+      interval: 5s
+      timeout: 3s
+      retries: 30
+    # No ports: the database is reachable only from the other containers.
+
+  migrate:
+    build: .
+    image: tutorbase-app
+    env_file: .env
+    command: ["npx", "tsx", "scripts/migrate.ts"]
+    depends_on:
+      postgres:
+        condition: service_healthy
+    restart: "no"
+
+  web:
+    build: .
+    image: tutorbase-app
+    env_file: .env
+    restart: unless-stopped
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+
+  worker:
+    build: .
+    image: tutorbase-app
+    env_file: .env
+    command: ["npx", "tsx", "src/worker.ts"]
+    restart: unless-stopped
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+
+  caddy:
+    image: caddy:2
+    restart: unless-stopped
+    ports:
+      - "80:80"
+      - "443:443"
+      - "443:443/udp"
+    volumes:
+      - ./deploy/Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    depends_on:
+      - web
+
+volumes:
+  pgdata:
+  caddy_data:
+  caddy_config:

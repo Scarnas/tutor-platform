@@ -1,0 +1,201 @@
+{
+  "areaLabel": "Paskyros skiltys",
+  "nav": {
+    "overview": "Apžvalga",
+    "lessons": "Pamokos",
+    "students": "Mokiniai",
+    "balance": "Balansas",
+    "invoices": "Sąskaitos",
+    "settings": "Nustatymai"
+  },
+  "overview": {
+    "title": "Sveiki, {name}",
+    "studentLead": "Čia matote savo pamokas ir korepetitorių pastabas.",
+    "upcoming": "Artimiausios pamokos",
+    "allLessons": "Visos pamokos",
+    "upcomingEmptyTitle": "Suplanuotų pamokų nėra",
+    "upcomingEmptyBody": "Pasirinkite korepetitorių ir laiką arba pateikite užklausą, ir korepetitorių parinksime mes.",
+    "upcomingEmptyStudent": "Kai tėvai arba globėjai rezervuos pamoką, ji atsiras čia.",
+    "matched": "Jums parinkti korepetitoriai",
+    "matchedBody": "{subject}: {tutor}",
+    "chooseTime": "Rinktis laiką",
+    "pendingRequests": "{count, plural, one {Nagrinėjame # jūsų užklausą} few {Nagrinėjame # jūsų užklausas} other {Nagrinėjame # jūsų užklausų}}. Kai parinksime korepetitorių, atsiųsime laišką.",
+    "balance": "Balansas",
+    "topUp": "Papildyti",
+    "needStudentTitle": "Pirmiausia pridėkite mokinį",
+    "needStudentBody": "Pamoka rezervuojama konkrečiam mokiniui, todėl reikia nurodyti jo vardą ir klasę. Jei mokotės patys, pridėkite save.",
+    "addStudent": "Pridėti mokinį"
+  },
+  "lessons": {
+    "title": "Pamokos",
+    "upcoming": "Būsimos",
+    "past": "Ankstesnės",
+    "pastEmpty": "Ankstesnių pamokų dar nėra.",
+    "book": "Rezervuoti pamoką"
+  },
+  "lesson": {
+    "back": "Visos pamokos",
+    "booked": "Pamoka rezervuota. Patvirtinimą su kalendoriaus įrašu išsiuntėme el. paštu.",
+    "details": {
+      "when": "Laikas",
+      "tutor": "Korepetitorius",
+      "student": "Mokinys",
+      "format": "Forma",
+      "price": "Kaina",
+      "status": "Būsena",
+      "payment": "Apmokėta"
+    },
+    "paymentMethods": {
+      "card": "Banko kortele",
+      "credit": "Iš balanso"
+    },
+    "joinTitle": "Prisijungimas prie pamokos",
+    "joinLink": "Atidaryti vaizdo skambutį",
+    "joinMissing": "Korepetitorius dar nenurodė vaizdo skambučio nuorodos. Jei jos nebus likus dienai iki pamokos, parašykite mums.",
+    "inPerson": "Pamoka vyks gyvai ({city}). Tikslią vietą suderinkite su korepetitoriumi per pirmąją pamoką arba parašykite mums.",
+    "awaitingPayment": "Rezervacija laukia apmokėjimo ir galioja iki {time}. Neapmokėjus laikas bus atlaisvintas.",
+    "cancelledFee": "Vėlyvo atšaukimo mokestis: {fee}.",
+    "cancellationReason": "Priežastis: {reason}",
+    "notesTitle": "Korepetitoriaus pastabos",
+    "notesEmpty": "Pastabų dar nėra. Korepetitorius jas parašo po pamokos.",
+    "homework": "Namų darbai",
+    "changeTitle": "Atšaukti arba perkelti",
+    "freeUntil": "Nemokamai atšaukti arba perkelti galite iki {deadline}.",
+    "lateNotice": "Iki pamokos liko mažiau nei {hours} val. Perkelti jos nebegalima, o atšaukus mokestis negrąžinamas.",
+    "studentNotice": "Atšaukti arba perkelti pamoką gali tik tėvai arba globėjai.",
+    "discountWelcome": "Pritaikyta naujo kliento nuolaida: {amount} (pilna kaina {full}).",
+    "discountPromo": "Pritaikytas nuolaidos kodas: {amount} (pilna kaina {full})."
+  },
+  "review": {
+    "title": "Atsiliepimas",
+    "lead": "Jūsų atsiliepimą perskaitysime ir paskelbsime korepetitoriaus profilyje be jūsų vardo.",
+    "rating": "Įvertinimas",
+    "ratingOption": "{rating} iš 5",
+    "body": "Atsiliepimas",
+    "bodyHint": "Kas pamokose pavyko ir ką patartumėte kitoms šeimoms? Nerašykite vaiko pavardės ar kitų asmens duomenų.",
+    "submit": "Pateikti atsiliepimą",
+    "submitted": "Ačiū. Atsiliepimą gavome ir paskelbsime jį peržiūrėję.",
+    "existing": "Jūsų atsiliepimas ({rating} iš 5)",
+    "errors": {
+      "not_found": "Pamoka nerasta.",
+      "lesson_not_completed": "Atsiliepimą galima parašyti tik po įvykusios pamokos.",
+      "already_reviewed": "Šiai pamokai atsiliepimas jau parašytas."
+    }
+  },
+  "students": {
+    "title": "Mokiniai",
+    "lead": "Renkame tik tai, ko reikia pamokoms: vardą, klasę ir gimimo metus. Pastabos apie mokymąsi nebūtinos.",
+    "emptyTitle": "Mokinių dar nėra",
+    "emptyBody": "Pridėkite mokinį, kuriam rezervuosite pamokas. Jei mokotės patys, pridėkite save.",
+    "addTitle": "Pridėti mokinį",
+    "fields": {
+      "firstName": "Vardas",
+      "level": "Klasė arba lygis",
+      "birthYear": "Gimimo metai",
+      "birthYearHint": "Pagal juos nustatome, ar reikalingas tėvų sutikimas ir ar mokinys gali turėti savo paskyrą.",
+      "learningNotes": "Pastabos korepetitoriui",
+      "learningNotesHint": "Pavyzdžiui, kurios temos sunkiausios. Sveikatos duomenų nerašykite.",
+      "guardianConsent": "Esu šio mokinio tėvas, motina arba globėjas ir sutinku, kad TutorBase tvarkytų jo duomenis pamokoms organizuoti. Jei mokinys pilnametis, žymėti nebūtina."
+    },
+    "add": "Pridėti mokinį",
+    "created": "Mokinys pridėtas.",
+    "updated": "Pakeitimai išsaugoti.",
+    "archived": "Mokinys pašalintas iš paskyros.",
+    "invited": "Kvietimas išsiųstas.",
+    "editTitle": "Keisti duomenis",
+    "remove": "Pašalinti mokinį",
+    "removeHint": "Ankstesnės pamokos liks istorijoje, o pastabos korepetitoriui bus ištrintos.",
+    "loginTitle": "Mokinio paskyra",
+    "loginActive": "Mokinys prisijungia adresu {email}.",
+    "loginTooYoung": "Savo paskyrą mokinys gali turėti nuo {age} metų. Iki tol pamokas ir pastabas matote jūs.",
+    "loginInviteLead": "Mokinys matys savo pamokas ir korepetitoriaus pastabas. Rezervuoti ir mokėti galėsite tik jūs.",
+    "inviteEmail": "Mokinio el. paštas",
+    "invite": "Siųsti kvietimą",
+    "inviteErrors": {
+      "not_found": "Mokinys nerastas.",
+      "too_young": "Šis mokinys dar per jaunas turėti savo paskyrą.",
+      "already_invited": "Šis mokinys jau turi paskyrą arba kvietimą.",
+      "email_taken": "Šiuo el. pašto adresu paskyros sukurti negalime. Nurodykite kitą adresą."
+    }
+  },
+  "balance": {
+    "title": "Balansas",
+    "current": "Dabartinis balansas",
+    "lead": "Iš balanso pamokas rezervuojate be mokėjimo žingsnio. Atšaukus pamoką laiku, pinigai grįžta į balansą.",
+    "topUpTitle": "Papildyti balansą",
+    "offer": "Sumokate {price}, balansas pasipildo {credit}",
+    "offerBonus": "{bonus} papildomai",
+    "buy": "Mokėti {price}",
+    "cardUnavailable": "Mokėjimai kortele šiuo metu neįjungti. Balansą gali papildyti agentūra gavusi banko pavedimą: parašykite mums.",
+    "checkoutDescription": "TutorBase balanso papildymas",
+    "historyTitle": "Balanso istorija",
+    "historyEmpty": "Balanso operacijų dar nebuvo.",
+    "columns": {
+      "date": "Data",
+      "reason": "Operacija",
+      "amount": "Suma"
+    },
+    "reasons": {
+      "package_purchase": "Balanso papildymas",
+      "lesson_booking": "Pamokos rezervacija",
+      "lesson_refund": "Grąžinta už atšauktą pamoką",
+      "package_refund": "Grąžintas papildymas",
+      "admin_adjustment": "Agentūros įrašas"
+    },
+    "verifyFirst": "Mokėti galėsite patvirtinę el. pašto adresą."
+  },
+  "invoices": {
+    "title": "Sąskaitos",
+    "lead": "Visų mokėjimų kvitai. Kiekvieną galite atsispausdinti arba išsaugoti kaip PDF.",
+    "emptyTitle": "Mokėjimų dar nebuvo",
+    "emptyBody": "Kvitas atsiras čia iškart po pirmo mokėjimo kortele.",
+    "columns": {
+      "number": "Numeris",
+      "date": "Data",
+      "description": "Už ką",
+      "amount": "Suma"
+    },
+    "lesson": "{lesson}, {date}",
+    "package": "Balanso papildymas",
+    "refunded": "grąžinta {amount}",
+    "receipt": {
+      "title": "Mokėjimo kvitas {number}",
+      "back": "Visos sąskaitos",
+      "print": "Spausdinti arba išsaugoti PDF",
+      "seller": "Pardavėjas",
+      "sellerPending": "Įmonės rekvizitai dar nepaskelbti.",
+      "buyer": "Pirkėjas",
+      "paidAt": "Apmokėta",
+      "method": "Mokėjimo būdas",
+      "methods": {
+        "stripe": "Banko kortelė",
+        "manual": "Banko pavedimas"
+      },
+      "item": "Paslauga",
+      "total": "Iš viso",
+      "refundedTotal": "Grąžinta",
+      "notInvoice": "Šis kvitas patvirtina mokėjimą. Tai nėra PVM sąskaita faktūra."
+    },
+    "series": "Savaitinių pamokų serija"
+  },
+  "settings": {
+    "title": "Nustatymai",
+    "profileTitle": "Kontaktiniai duomenys",
+    "email": "El. paštas",
+    "emailHint": "El. pašto adreso pakeisti negalima. Jei reikia, parašykite mums.",
+    "saved": "Duomenys išsaugoti.",
+    "exportTitle": "Jūsų duomenys",
+    "exportBody": "Atsisiųskite visus duomenis, kuriuos apie jus ir jūsų mokinius saugome, JSON formatu.",
+    "export": "Atsisiųsti duomenis",
+    "deleteTitle": "Paskyros ištrynimas",
+    "deleteBody": "Ištrynus paskyrą jūsų ir mokinių asmens duomenys bus pašalinti negrįžtamai. Mokėjimų įrašai lieka be vardų, nes juos saugoti privalome pagal apskaitos reikalavimus. Nepanaudotas balansas negrąžinamas automatiškai: prieš trindami parašykite mums.",
+    "deletePassword": "Slaptažodis",
+    "deleteConfirm": "Suprantu, kad paskyros atkurti nebus galima.",
+    "delete": "Ištrinti paskyrą",
+    "deleting": "Trinama…",
+    "deleteErrors": {
+      "wrong_password": "Neteisingas slaptažodis.",
+      "has_upcoming_lessons": "Turite suplanuotų pamokų. Pirmiausia jas atšaukite arba palaukite, kol jos įvyks."
+    }
+  }
+}

@@ -1,0 +1,14 @@
+.git
+node_modules
+.next
+.env
+.env.*
+!.env.example
+tutor-import
+backups
+playwright-report
+test-results
+coverage
+tests/e2e/.auth
+*.tsbuildinfo
+.DS_Store

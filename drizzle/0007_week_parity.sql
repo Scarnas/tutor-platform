@@ -1,0 +1,2 @@
+ALTER TABLE "availability_rules" ADD COLUMN "weeks" text DEFAULT 'every' NOT NULL;--> statement-breakpoint
+ALTER TABLE "availability_rules" ADD CONSTRAINT "availability_rules_weeks_valid" CHECK ("availability_rules"."weeks" IN ('every', 'even', 'odd'));

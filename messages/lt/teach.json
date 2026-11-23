@@ -1,0 +1,179 @@
+{
+  "areaLabel": "Korepetitoriaus skiltys",
+  "nav": {
+    "overview": "Apžvalga",
+    "availability": "Grafikas",
+    "lessons": "Pamokos",
+    "earnings": "Uždarbis",
+    "profile": "Profilis"
+  },
+  "status": {
+    "pendingTitle": "Paraiška laukia peržiūros",
+    "pendingBody": "Kol ją peržiūrime, galite papildyti profilį ir susidėlioti grafiką. Klientai jūsų profilio dar nemato.",
+    "draftTitle": "Paraiška nepateikta",
+    "draftBody": "Užpildykite profilį ir pateikite paraišką peržiūrai.",
+    "rejectedTitle": "Paraiška nepatvirtinta",
+    "rejectedBody": "Priežastis: {reason}",
+    "rejectedHint": "Pataisę profilį galite pateikti paraišką iš naujo.",
+    "suspendedTitle": "Profilis sustabdytas",
+    "suspendedBody": "Klientai jūsų profilio nemato ir naujų pamokų rezervuoti negali. Jei manote, kad tai klaida, parašykite mums.",
+    "resubmit": "Pateikti paraišką iš naujo",
+    "resubmitted": "Paraiška pateikta peržiūrai."
+  },
+  "overview": {
+    "title": "Sveiki, {name}",
+    "toClose": "Pamokos, kurias reikia užbaigti",
+    "toCloseBody": "Pažymėkite, ar pamoka įvyko, ir palikite pastabas šeimai.",
+    "upcoming": "Artimiausios pamokos",
+    "upcomingEmptyTitle": "Suplanuotų pamokų nėra",
+    "upcomingEmptyBody": "Kai klientas rezervuos laiką jūsų grafike, gausite laišką, o pamoka atsiras čia.",
+    "noRulesTitle": "Grafikas tuščias",
+    "noRulesBody": "Kol nenurodėte, kada galite dirbti, klientai negali rezervuoti pamokų.",
+    "setRules": "Nustatyti grafiką",
+    "publicProfile": "Peržiūrėti viešą profilį"
+  },
+  "availability": {
+    "title": "Grafikas",
+    "lead": "Nurodykite, kada paprastai galite vesti pamokas. Laikas nurodomas Lietuvos laiku. Jau rezervuotų pamokų grafiko pakeitimai nepaliečia.",
+    "weeklyTitle": "Savaitės grafikas",
+    "weeklyHint": "Kiekvienai dienai galite nurodyti iki {count} laiko tarpų. Jei jūsų paskaitos keičiasi kas savaitę, kiekvienam tarpui pasirinkite, ar jis galioja kas savaitę, ar tik lyginėmis arba tik nelyginėmis savaitėmis. Tuščius laukus tiesiog palikite.",
+    "from": "{weekday}, {index} tarpas: nuo",
+    "to": "{weekday}, {index} tarpas: iki",
+    "columnFrom": "Nuo",
+    "columnTo": "Iki",
+    "save": "Išsaugoti grafiką",
+    "saved": "Grafikas išsaugotas.",
+    "errors": {
+      "invalid_range": "Patikrinkite laiką: pabaiga turi būti vėlesnė už pradžią, o abu laukai užpildyti.",
+      "overlap": "Tos pačios dienos laiko tarpai persidengia. Lyginių ir nelyginių savaičių tarpai gali sutapti, o „kas savaitę“ tarpas negali sutapti su jokiu kitu."
+    },
+    "exceptionsTitle": "Išimtys",
+    "exceptionsLead": "Atostogos, vienkartinis užimtumas arba papildomas laikas konkrečią dieną.",
+    "exceptionsEmpty": "Išimčių nėra.",
+    "kinds": {
+      "unavailable": "Nedirbu",
+      "extra": "Papildomas laikas"
+    },
+    "wholeDay": "visą dieną",
+    "addTitle": "Pridėti išimtį",
+    "date": "Data",
+    "kind": "Tipas",
+    "start": "Nuo",
+    "end": "Iki",
+    "timeHint": "Norėdami pažymėti visą nedarbo dieną, laiko laukus palikite tuščius.",
+    "add": "Pridėti",
+    "remove": "Pašalinti",
+    "removeLabel": "Pašalinti išimtį: {date}",
+    "exceptionAdded": "Išimtis pridėta.",
+    "exceptionRemoved": "Išimtis pašalinta.",
+    "weeks": "{weekday}, {index} tarpas: kuriomis savaitėmis",
+    "weekOptions": {
+      "every": "Kas savaitę",
+      "even": "Lyginėmis savaitėmis",
+      "odd": "Nelyginėmis savaitėmis"
+    },
+    "parity": {
+      "even": "lyginė",
+      "odd": "nelyginė",
+      "thisWeek": "Ši savaitė, nuo {from} iki {to}, yra {parity}.",
+      "nextWeek": "Kita savaitė, nuo {from} iki {to}, yra {parity}.",
+      "hint": "Savaitės keičiasi paeiliui ir per Naujuosius metus. Jei jūsų universitetas lygines savaites skaičiuoja kitaip, tiesiog pasirinkite priešingą variantą."
+    }
+  },
+  "lessons": {
+    "title": "Pamokos",
+    "upcoming": "Būsimos",
+    "past": "Ankstesnės",
+    "empty": "Pamokų dar nėra."
+  },
+  "lesson": {
+    "back": "Visos pamokos",
+    "payout": "Jūsų uždarbis",
+    "studentTitle": "Mokinys",
+    "studentLevel": "{name}, {level}",
+    "learningNotes": "Šeimos pastabos",
+    "noLearningNotes": "Šeima pastabų nepaliko.",
+    "closeTitle": "Pamokos užbaigimas",
+    "closeLead": "Pamoka baigėsi. Pažymėkite, kaip ji praėjo.",
+    "closeTooEarly": "Užbaigti pamoką galėsite jai pasibaigus.",
+    "completed": "Pamoka įvyko",
+    "noShow": "Mokinys nedalyvavo",
+    "completedDone": "Pamoka pažymėta kaip įvykusi.",
+    "noShowDone": "Pažymėta, kad mokinys nedalyvavo.",
+    "closeErrors": {
+      "not_found": "Pamoka nerasta.",
+      "not_closable": "Šios pamokos užbaigti dar negalima arba ji jau užbaigta."
+    },
+    "noteTitle": "Pastabos po pamokos",
+    "noteBody": "Kas nagrinėta ir kaip sekėsi",
+    "noteHomework": "Namų darbai",
+    "noteShared": "Rodyti pastabas šeimai",
+    "noteSharedHint": "Nepažymėjus pastabas matysite tik jūs ir agentūra.",
+    "noteSave": "Išsaugoti pastabas",
+    "noteSaved": "Pastabos išsaugotos.",
+    "cancelTitle": "Atšaukimas",
+    "cancelLead": "Jei pamokos vesti negalite, atšaukite ją kuo anksčiau. Klientui bus grąžinta visa suma."
+  },
+  "earnings": {
+    "title": "Uždarbis",
+    "lead": "Suma, kuri jums priklauso už įvykusias pamokas, atskaičius agentūros dalį ({commission} %). Išmokas agentūra perveda pagal jūsų sutartį.",
+    "empty": "Kai įvyks pirmoji pamoka, čia matysite uždarbį pagal mėnesius.",
+    "columns": {
+      "month": "Mėnuo",
+      "lessons": "Pamokos",
+      "amount": "Uždarbis"
+    }
+  },
+  "profile": {
+    "title": "Profilis",
+    "lead": "Šią informaciją mato klientai. Telefono ir el. pašto jie nemato.",
+    "publicTitle": "Viešas profilis",
+    "headline": "Trumpas prisistatymas",
+    "headlineHint": "Viena eilutė sąraše, pvz., ko ir kam mokote.",
+    "bio": "Apie jus",
+    "bioHint": "Kaip dirbate, ko tikėtis per pirmąją pamoką, kokiems mokiniams jūsų pamokos tinka labiausiai.",
+    "education": "Išsilavinimas ir patirtis",
+    "languages": "Pamokų kalbos",
+    "formats": "Pamokų forma",
+    "city": "Miestas",
+    "cityHint": "Reikalingas, jei vedate gyvas pamokas.",
+    "meetingUrl": "Vaizdo skambučio nuoroda",
+    "meetingUrlHint": "Nuolatinė jūsų pokalbių kambario nuoroda. Klientas ją mato tik rezervavęs pamoką.",
+    "saved": "Profilis išsaugotas.",
+    "offersTitle": "Dalykai ir kainos",
+    "offersLead": "Pažymėkite dalykus, kurių mokote, ir kiekvienam nurodykite klases bei kainą, kurią moka klientas.",
+    "offerColumns": {
+      "subject": "Dalykas",
+      "from": "Nuo klasės",
+      "to": "Iki klasės",
+      "rate": "€ / val.",
+      "exams": "Ruošiu"
+    },
+    "offerLabels": {
+      "enabled": "Mokau: {subject}",
+      "from": "{subject}: nuo klasės",
+      "to": "{subject}: iki klasės",
+      "rate": "{subject}: kaina eurais už valandą",
+      "exam": "{subject}: {exam}"
+    },
+    "offersSave": "Išsaugoti dalykus",
+    "offersSaved": "Dalykai išsaugoti.",
+    "offerErrors": {
+      "invalidRow": "Patikrinkite pažymėtų dalykų klases ir kainą. Kaina turi būti nuo {minRate} iki {maxRate} eurų, o klasės nurodytos didėjimo tvarka.",
+      "none": "Pažymėkite bent vieną dalyką."
+    },
+    "photo": {
+      "title": "Nuotrauka",
+      "none": "Nuotraukos dar nėra, todėl klientai mato jūsų inicialus. Profiliai su nuotrauka kelia daugiau pasitikėjimo.",
+      "pending": "Nuotrauka įkelta ir laukia peržiūros. Klientai ją matys, kai agentūra ją patvirtins.",
+      "rejected": "Ši nuotrauka nepatvirtinta. Įkelkite kitą: aiškų, gerai apšviestą portretą be kitų žmonių.",
+      "approved": "Ši nuotrauka rodoma jūsų viešame profilyje.",
+      "file": "Nuotraukos failas",
+      "hint": "JPEG, PNG arba WebP, iki 5 MB. Nuotrauka bus apkarpyta iki kvadrato.",
+      "upload": "Įkelti nuotrauką",
+      "remove": "Pašalinti nuotrauką",
+      "uploaded": "Nuotrauka įkelta. Ji bus matoma klientams po peržiūros.",
+      "removed": "Nuotrauka pašalinta."
+    }
+  }
+}

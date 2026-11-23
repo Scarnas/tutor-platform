@@ -1,0 +1,121 @@
+{
+  "title": "Pamokos rezervacija",
+  "lead": "Korepetitorius: {tutor}",
+  "checkoutDescription": "TutorBase pamoka",
+  "loginFirst": "Rezervuoti gali prisijungę tėvai, globėjai arba pilnamečiai mokiniai.",
+  "wrongRole": "Rezervuoti pamokas galima tik iš kliento paskyros.",
+  "config": {
+    "legend": "Pamoka",
+    "student": "Mokinys",
+    "subject": "Dalykas",
+    "subjectOption": "{subject}, {price} / val.",
+    "duration": "Trukmė",
+    "format": "Forma",
+    "show": "Rodyti laisvą laiką",
+    "noOfferForStudent": "Šis korepetitorius nemoko pasirinkto dalyko {level}. Pasirinkite kitą dalyką arba korepetitorių."
+  },
+  "slots": {
+    "legend": "Laikas",
+    "timezone": "Laikas rodomas Lietuvos laiku.",
+    "previousWeek": "Ankstesnė savaitė",
+    "nextWeek": "Kita savaitė",
+    "weekOf": "Savaitė nuo {date}",
+    "emptyTitle": "Laisvo laiko nėra",
+    "emptyBody": "Per artimiausias {days} d. šis korepetitorius laisvo laiko pasirinktos trukmės pamokai neturi. Pabandykite trumpesnę pamoką arba pateikite užklausą, ir parinksime kitą korepetitorių.",
+    "noneOnDay": "Laisvo laiko nėra"
+  },
+  "payment": {
+    "legend": "Apmokėjimas",
+    "price": "Pamokos kaina",
+    "credit": "Iš balanso (turite {balance})",
+    "creditShort": "Iš balanso (turite {balance}, trūksta {missing})",
+    "card": "Banko kortele",
+    "cardUnavailable": "Mokėjimai kortele šiuo metu neįjungti.",
+    "policy": "Nemokamai atšaukti arba perkelti pamoką galėsite likus bent {hours} val. iki jos pradžios.",
+    "free": "nemokama"
+  },
+  "submit": "Rezervuoti ir apmokėti",
+  "pending": "Rezervuojama…",
+  "errors": {
+    "tutor_unavailable": "Šis korepetitorius pamokų šiuo metu neveda.",
+    "student_not_found": "Mokinys nerastas. Patikrinkite, ar jis pridėtas jūsų paskyroje.",
+    "level_not_offered": "Korepetitorius šio dalyko pasirinkto mokinio klasei nemoko.",
+    "format_not_offered": "Korepetitorius tokia forma pamokų neveda.",
+    "invalid_duration": "Pasirinkite vieną iš siūlomų trukmių.",
+    "slot_unavailable": "Šį laiką ką tik užėmė kitas klientas arba jis nebegalimas. Pasirinkite kitą laiką.",
+    "insufficient_credit": "Balanse nepakanka lėšų. Papildykite balansą arba mokėkite kortele.",
+    "card_payments_unavailable": "Mokėjimo kortele pradėti nepavyko. Bandykite dar kartą arba mokėkite iš balanso.",
+    "promo_invalid": "Nuolaidos kodas negalioja arba jau panaudotas. Pašalinkite jį arba įveskite kitą.",
+    "invalid_weeks": "Pasirinkite siūlomą savaičių skaičių.",
+    "series_unavailable": "Ne visomis savaitėmis šis laikas laisvas. Pasirinkite kitą laiką arba mažiau savaičių.",
+    "series_unavailable_dates": "Šis laikas užimtas šiomis dienomis: {dates}. Pasirinkite kitą laiką arba mažiau savaičių. Niekas nerezervuota."
+  },
+  "cancel": {
+    "title": "Atšaukti pamoką",
+    "open": "Atšaukti pamoką",
+    "freeOutcome": "Atšaukus dabar bus grąžinta visa suma: {amount}.",
+    "lateOutcome": "Atšaukus dabar mokestis negrąžinamas, nes iki pamokos liko mažiau nei {hours} val.",
+    "partialOutcome": "Atšaukus dabar bus grąžinta {amount}.",
+    "tutorOutcome": "Klientui bus grąžinta visa suma ir išsiųstas pranešimas.",
+    "unpaidOutcome": "Rezervacija neapmokėta, todėl bus tiesiog panaikinta.",
+    "reason": "Priežastis",
+    "reasonHint": "Matys ir kita pusė.",
+    "confirm": "Taip, atšaukti",
+    "keep": "Palikti pamoką",
+    "done": "Pamoka atšaukta. Pranešimus išsiuntėme el. paštu.",
+    "errors": {
+      "not_found": "Pamoka nerasta.",
+      "not_cancellable": "Šios pamokos atšaukti nebegalima."
+    },
+    "noChargeOutcome": "Už šią pamoką nemokėjote, todėl grąžinti nėra ko. Pamoka bus atšaukta."
+  },
+  "reschedule": {
+    "title": "Perkelti pamoką",
+    "lead": "Pasirinkite naują laiką. Kaina ir trukmė nesikeičia.",
+    "submit": "Perkelti",
+    "done": "Pamoka perkelta. Atnaujintą kalendoriaus įrašą išsiuntėme el. paštu.",
+    "errors": {
+      "not_found": "Pamoka nerasta.",
+      "not_reschedulable": "Šios pamokos perkelti nebegalima.",
+      "too_late": "Iki pamokos liko per mažai laiko, todėl perkelti jos nebegalima.",
+      "slot_unavailable": "Šis laikas nebegalimas. Pasirinkite kitą."
+    }
+  },
+  "paymentReturn": {
+    "title": "Mokėjimas",
+    "succeededTitle": "Mokėjimas gautas",
+    "succeededLesson": "Pamoka patvirtinta. Kvitą ir kalendoriaus įrašą išsiuntėme el. paštu.",
+    "succeededPackage": "Balansas papildytas. Kvitą išsiuntėme el. paštu.",
+    "pendingTitle": "Laukiame patvirtinimo",
+    "pendingBody": "Bankas mokėjimą dar tvirtina. Paprastai tai trunka kelias sekundes: atnaujinkite puslapį.",
+    "failedTitle": "Mokėjimas neįvyko",
+    "failedBody": "Pinigai nenuskaityti. Galite bandyti rezervuoti dar kartą.",
+    "refundedBody": "Kol mokėjote, pasirinktą laiką užėmė kitas klientas. Visą sumą grąžiname į jūsų kortelę. Atsiprašome.",
+    "refresh": "Atnaujinti",
+    "toLesson": "Peržiūrėti pamoką",
+    "toBalance": "Peržiūrėti balansą",
+    "toAccount": "Grįžti į paskyrą",
+    "toLessons": "Peržiūrėti pamokas",
+    "succeededSeries": "Mokėjimas gautas, pamokos patvirtintos. Jei kurios nors pamokos laikas per tą laiką tapo užimtas, jos suma liko jūsų balanse."
+  },
+  "promo": {
+    "label": "Nuolaidos kodas",
+    "rejected": "Šis kodas negalioja arba jau panaudotas.",
+    "applied": "Pritaikytas nuolaidos kodas {code}."
+  },
+  "welcome": {
+    "applied": "{left, plural, =0 {Pritaikyta naujo kliento nuolaida.} one {Pritaikyta naujo kliento nuolaida. Ji galios dar # pamokai.} other {Pritaikyta naujo kliento nuolaida. Ji galios dar # pamokoms.}}"
+  },
+  "series": {
+    "label": "Kartoti kas savaitę",
+    "hint": "Tas pats laikas tą pačią savaitės dieną. Apmokama iš karto už visas pamokas.",
+    "option": "{count, plural, =1 {Viena pamoka} one {# savaitę iš eilės} few {# savaites iš eilės} other {# savaičių iš eilės}}",
+    "pickFirst": "Pasirinkite pirmosios pamokos laiką. Kitos {count, plural, one {# pamoka} few {# pamokos} other {# pamokų}} vyks tuo pačiu laiku kas savaitę; jei kuri nors savaitė užimta, pranešime prieš apmokėjimą.",
+    "price": "{count, plural, one {# pamokos} other {# pamokų}} kaina",
+    "position": "Pamoka {position} iš {total} šioje savaitinėje serijoje.",
+    "cancelTitle": "{count, plural, one {Atšaukti likusią # pamoką} few {Atšaukti visas likusias # pamokas} other {Atšaukti visas likusias # pamokų}}",
+    "cancelLead": "Kiekvienai pamokai taikoma ta pati taisyklė: jei iki jos liko bent {hours} val., pinigai grąžinami, jei mažiau, mokestis negrąžinamas.",
+    "cancelSubmit": "{count, plural, one {Atšaukti # pamoką} few {Atšaukti # pamokas} other {Atšaukti # pamokų}}",
+    "cancelled": "{count, plural, one {Atšaukta # pamoka} few {Atšauktos # pamokos} other {Atšaukta # pamokų}}. Grąžinta {amount}."
+  }
+}

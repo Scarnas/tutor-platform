@@ -1,0 +1,531 @@
+import { eq } from "drizzle-orm";
+import { afterAll, beforeEach, describe, expect, it } from "vitest";
+import { deleteAccount, exportAccountData } from "@/features/account/privacy";
+import { createStudent, inviteStudent } from "@/features/account/students";
+import {
+  lessonsPerWeek,
+  revenuePerMonth,
+  setUserSuspended,
+  tutorActivity,
+} from "@/features/admin/reports";
+import { matchRequest, suggestTutors, getRequest } from "@/features/admin/requests";
+import { decideOnTutor } from "@/features/admin/tutors";
+import { submitTutorApplication } from "@/features/applications/service";
+import { registerGuardian, setPasswordWithToken, verifyEmail } from "@/features/auth/service";
+import { adjustCredit } from "@/features/billing/service";
+import { getBalanceCents } from "@/features/billing/ledger";
+import { bookLesson } from "@/features/lessons/booking";
+import { closeLesson } from "@/features/lessons/changes";
+import { queueDueReminders } from "@/features/lessons/reminders";
+import { createRequest } from "@/features/requests/service";
+import { createReview, moderateReview } from "@/features/reviews/service";
+import { listMonthlyEarnings, listTutorOffers, replaceOffers } from "@/features/teach/service";
+import { listPublicTutors, listPublishedReviews } from "@/features/tutors/queries";
+import { hashPassword } from "@/server/auth/password";
+import { hashToken } from "@/server/auth/tokens";
+import { closeDatabase, db } from "@/server/db/client";
+import * as s from "@/server/db/schema";
+import { consumeRateLimit } from "@/server/rate-limit";
+import {
+  bookingInput,
+  createAdmin,
+  createGuardian,
+  createTutor,
+  NOW,
+  resetDatabase,
+  SLOT,
+} from "./fixtures";
+
+beforeEach(resetDatabase);
+afterAll(closeDatabase);
+
+const hoursAfter = (date: Date, hours: number) => new Date(date.getTime() + hours * 3_600_000);
+const noFilters = { page: 1 } as const;
+
+/** Reads the token out of the newest queued email of a template (tokens are stored hashed). */
+async function tokenFromEmail(template: string): Promise<string> {
+  const rows = await db.select().from(s.emailEvents).where(eq(s.emailEvents.template, template));
+  const url = String(rows.at(-1)?.payload.url);
+  return new URL(url).searchParams.get("token") ?? "";
+}
+
+describe("registration and email verification", () => {
+  const input = {
+    fullName: "Rūta Žemaitė",
+    email: "ruta@test.invalid",
+    phone: null,
+    password: "ilgas-slaptazodis",
+  };
+
+  it("creates the account with consents, then verifies it once", async () => {
+    await registerGuardian(input);
+    const [user] = await db.select().from(s.users).where(eq(s.users.email, input.email));
+    expect(user?.emailVerifiedAt).toBeNull();
+    expect(user?.passwordHash).toMatch(/^\$argon2id\$/);
+    const consents = await db.select().from(s.consents).where(eq(s.consents.userId, user!.id));
+    expect(consents.map((c) => c.kind).toSorted()).toEqual(["privacy", "terms"]);
+
+    const token = await tokenFromEmail("verify_email");
+    const [stored] = await db.select().from(s.authTokens);
+    expect(stored?.tokenHash).toBe(hashToken(token));
+    expect(stored?.tokenHash).not.toBe(token);
+
+    expect(await verifyEmail(token)).toMatchObject({ role: "guardian" });
+    expect(await verifyEmail(token)).toBeNull();
+  });
+
+  it("reveals nothing and changes nothing when the email is already registered", async () => {
+    await registerGuardian(input);
+    const second = await registerGuardian({ ...input, fullName: "Kitas Žmogus" });
+    expect(second.emailEventId).toBeNull();
+    const users = await db.select().from(s.users);
+    expect(users).toHaveLength(1);
+    expect(users[0]?.fullName).toBe("Rūta Žemaitė");
+  });
+
+  it("attaches earlier requests to the account only after the email is verified", async () => {
+    await createRequest(
+      {
+        subject: "mathematics",
+        level: 9,
+        goal: "catch_up",
+        message: null,
+        format: "online",
+        city: null,
+        scheduleSlots: ["weekday_evening"],
+        contactName: "Rūta",
+        contactEmail: input.email,
+        contactPhone: "+37061234567",
+        privacyConsent: "on",
+      },
+      null,
+    );
+    await registerGuardian(input);
+    expect((await db.select().from(s.requests))[0]?.guardianId).toBeNull();
+    await verifyEmail(await tokenFromEmail("verify_email"));
+    expect((await db.select().from(s.requests))[0]?.guardianId).not.toBeNull();
+  });
+});
+
+describe("tutor application and approval", () => {
+  const application = {
+    fullName: "Ąžuolas Šimkus",
+    email: "azuolas@test.invalid",
+    phone: "+37061234567",
+    password: "ilgas-slaptazodis",
+    subjects: ["mathematics", "physics"] as ("mathematics" | "physics")[],
+    minLevel: 5,
+    maxLevel: 12,
+    hourlyRate: 25,
+    languages: ["lt"] as "lt"[],
+    offersOnline: "on" as const,
+    offersInPerson: undefined,
+    city: null,
+    education: "VU",
+    applicationNote: "Noriu mokyti.",
+    acceptTerms: "on" as const,
+  };
+
+  it("keeps a tutor invisible until an admin approves, and hides them again when suspended", async () => {
+    const admin = await createAdmin();
+    await submitTutorApplication(application);
+    const [profile] = await db.select().from(s.tutorProfiles);
+    expect(profile).toMatchObject({ status: "pending", slug: "azuolas-simkus" });
+    expect((await listPublicTutors(noFilters)).total).toBe(0);
+
+    const decide = (decision: "approve" | "reject" | "suspend" | "reinstate") =>
+      decideOnTutor({
+        tutorProfileId: profile!.id,
+        adminUserId: admin.userId,
+        decision,
+        reason: "Priežastis",
+      });
+
+    expect(await decide("suspend")).toBeNull();
+    expect(await decide("approve")).toHaveLength(1);
+    expect((await listPublicTutors(noFilters)).tutors[0]?.name).toBe("Ąžuolas Šimkus");
+    expect(await decide("approve")).toBeNull();
+
+    await decide("suspend");
+    expect((await listPublicTutors(noFilters)).total).toBe(0);
+    await decide("reinstate");
+    expect((await listPublicTutors(noFilters)).total).toBe(1);
+
+    const audit = await db.select({ action: s.auditLog.action }).from(s.auditLog);
+    expect(audit.map((entry) => entry.action)).toEqual([
+      "tutor.approved",
+      "tutor.suspended",
+      "tutor.reinstated",
+    ]);
+  });
+
+  it("never exposes contact details in the public tutor data", async () => {
+    const admin = await createAdmin();
+    await submitTutorApplication(application);
+    const [profile] = await db.select().from(s.tutorProfiles);
+    await decideOnTutor({
+      tutorProfileId: profile!.id,
+      adminUserId: admin.userId,
+      decision: "approve",
+      reason: null,
+    });
+    const serialised = JSON.stringify(await listPublicTutors(noFilters));
+    expect(serialised).not.toContain("azuolas@test.invalid");
+    expect(serialised).not.toContain("37061234567");
+  });
+
+  it("gives a second applicant with the same name a distinct slug", async () => {
+    await submitTutorApplication(application);
+    await submitTutorApplication({ ...application, email: "kitas@test.invalid" });
+    const slugs = (await db.select({ slug: s.tutorProfiles.slug }).from(s.tutorProfiles)).map(
+      (p) => p.slug,
+    );
+    expect(slugs.toSorted()).toEqual(["azuolas-simkus", "azuolas-simkus-2"]);
+  });
+});
+
+describe("requests and matching", () => {
+  it("suggests fitting tutors and emails the requester when one is matched", async () => {
+    const [admin, tutor] = await Promise.all([createAdmin(), createTutor()]);
+    await createTutor({ status: "pending" });
+    const { requestId } = await createRequest(
+      {
+        subject: "mathematics",
+        level: 10,
+        goal: "exam_pupp",
+        message: null,
+        format: "online",
+        city: null,
+        scheduleSlots: ["weekday_evening", "weekend_morning"],
+        contactName: "Daiva",
+        contactEmail: "daiva@test.invalid",
+        contactPhone: "+37061234567",
+        privacyConsent: "on",
+      },
+      null,
+    );
+    const queued = (await db.select({ t: s.emailEvents.template }).from(s.emailEvents)).map(
+      (e) => e.t,
+    );
+    expect(queued.toSorted()).toEqual(["request_received", "request_received_admin"]);
+
+    const request = await getRequest(requestId);
+    const suggestions = await suggestTutors(request!);
+    expect(suggestions.map((suggestion) => suggestion.tutorProfileId)).toEqual([
+      tutor.tutorProfileId,
+    ]);
+    expect(suggestions[0]?.reasons).toContain("schedule_full");
+
+    await matchRequest({
+      requestId,
+      tutorProfileId: tutor.tutorProfileId,
+      adminUserId: admin.userId,
+    });
+    expect(await getRequest(requestId)).toMatchObject({ status: "matched" });
+    const [email] = await db
+      .select()
+      .from(s.emailEvents)
+      .where(eq(s.emailEvents.template, "tutor_matched"));
+    expect(email?.toEmail).toBe("daiva@test.invalid");
+  });
+});
+
+describe("reviews", () => {
+  it("accepts one review per completed lesson and publishes only after moderation", async () => {
+    const [admin, guardian, tutor] = await Promise.all([
+      createAdmin(),
+      createGuardian({ creditCents: 5000 }),
+      createTutor(),
+    ]);
+    const booked = await bookLesson(bookingInput(guardian, tutor), NOW);
+    if (!booked.ok) throw new Error(booked.error);
+    const review = {
+      lessonId: booked.value.lessonId,
+      authorUserId: guardian.userId,
+      rating: 5,
+      body: "Aiškiai paaiškina.",
+    };
+
+    expect(await createReview(review)).toEqual({ ok: false, error: "lesson_not_completed" });
+    await closeLesson(
+      {
+        lessonId: review.lessonId,
+        outcome: "completed",
+        actor: { userId: tutor.userId, isAdmin: false },
+      },
+      hoursAfter(SLOT, 2),
+    );
+    expect(await createReview(review)).toEqual({ ok: true, value: null });
+    expect(await createReview(review)).toEqual({ ok: false, error: "already_reviewed" });
+    expect(await listPublishedReviews(tutor.tutorProfileId)).toHaveLength(0);
+
+    const [pending] = await db.select().from(s.reviews);
+    const moderate = () =>
+      moderateReview({
+        reviewId: pending!.id,
+        adminUserId: admin.userId,
+        decision: "published",
+        reason: null,
+      });
+    expect(await moderate()).toBe(true);
+    expect(await moderate()).toBe(false);
+    expect(await listPublishedReviews(tutor.tutorProfileId)).toHaveLength(1);
+  });
+});
+
+describe("students and consent", () => {
+  it("requires guardian consent for a minor and records it", async () => {
+    const guardian = await createGuardian();
+    const minor = { firstName: "Ugnė", level: 6, birthYear: 2014, learningNotes: null };
+
+    expect(await createStudent(guardian, minor, false, NOW)).toEqual({
+      ok: false,
+      error: "consent_required",
+    });
+    const created = await createStudent(guardian, minor, true, NOW);
+    expect(created.ok).toBe(true);
+    const consents = await db
+      .select()
+      .from(s.consents)
+      .where(eq(s.consents.kind, "guardian_for_minor"));
+    expect(consents).toHaveLength(1);
+    expect(consents[0]?.documentVersion).toBeTruthy();
+  });
+
+  it("refuses a login for a student under 16 and invites one who is old enough", async () => {
+    const guardian = { ...(await createGuardian()), fullName: "Test Guardian" };
+    const young = await createStudent(
+      guardian,
+      { firstName: "Ugnė", level: 6, birthYear: 2014, learningNotes: null },
+      true,
+      NOW,
+    );
+    const older = await createStudent(
+      guardian,
+      { firstName: "Tomas", level: 11, birthYear: 2009, learningNotes: null },
+      true,
+      NOW,
+    );
+    if (!young.ok || !older.ok) throw new Error("fixture");
+
+    expect(
+      await inviteStudent(guardian, young.value.studentProfileId, "ugne@test.invalid", NOW),
+    ).toEqual({
+      ok: false,
+      error: "too_young",
+    });
+    expect(
+      (await inviteStudent(guardian, older.value.studentProfileId, "tomas@test.invalid", NOW)).ok,
+    ).toBe(true);
+
+    const account = await setPasswordWithToken({
+      token: await tokenFromEmail("student_invite"),
+      kind: "student_invite",
+      password: "ilgas-slaptazodis",
+      now: NOW,
+    });
+    expect(account).toMatchObject({ role: "student" });
+  });
+});
+
+describe("data export and account deletion", () => {
+  it("exports the person's own data without other people's identifiers", async () => {
+    const [guardian, tutor] = await Promise.all([
+      createGuardian({ creditCents: 5000 }),
+      createTutor(),
+    ]);
+    await bookLesson(bookingInput(guardian, tutor), NOW);
+    const data = await exportAccountData(guardian.userId);
+
+    expect(data.account?.email).toBe(guardian.email);
+    expect(data.students).toHaveLength(1);
+    expect(data.lessons).toHaveLength(1);
+    expect(data.balanceLedger).toHaveLength(2);
+    expect(JSON.stringify(data)).not.toContain(tutor.tutorProfileId);
+  });
+
+  it("erases personal data, keeps financial records and blocks deletion while lessons are pending", async () => {
+    const [guardian, tutor] = await Promise.all([
+      createGuardian({ creditCents: 5000 }),
+      createTutor(),
+    ]);
+    await db
+      .update(s.users)
+      .set({ passwordHash: await hashPassword("ilgas-slaptazodis") })
+      .where(eq(s.users.id, guardian.userId));
+    const booked = await bookLesson(bookingInput(guardian, tutor), NOW);
+    if (!booked.ok) throw new Error(booked.error);
+
+    expect(await deleteAccount(guardian.userId, "neteisingas", NOW)).toEqual({
+      ok: false,
+      error: "wrong_password",
+    });
+    expect(await deleteAccount(guardian.userId, "ilgas-slaptazodis", NOW)).toEqual({
+      ok: false,
+      error: "has_upcoming_lessons",
+    });
+
+    const afterLesson = hoursAfter(SLOT, 3);
+    await closeLesson(
+      {
+        lessonId: booked.value.lessonId,
+        outcome: "completed",
+        actor: { userId: tutor.userId, isAdmin: false },
+      },
+      afterLesson,
+    );
+    expect(await deleteAccount(guardian.userId, "ilgas-slaptazodis", afterLesson)).toEqual({
+      ok: true,
+      value: null,
+    });
+
+    const [user] = await db.select().from(s.users).where(eq(s.users.id, guardian.userId));
+    expect(user).toMatchObject({ status: "deleted", phone: null, passwordHash: null });
+    expect(user?.email).not.toBe(guardian.email);
+    const [student] = await db.select().from(s.studentProfiles);
+    expect(student?.firstName).not.toBe("Mokinys");
+    expect(student?.archivedAt).not.toBeNull();
+    expect(await db.select().from(s.lessons)).toHaveLength(1);
+  });
+});
+
+describe("admin money and access controls", () => {
+  it("adjusts balance with an audit entry and never below zero", async () => {
+    const [admin, guardian] = await Promise.all([createAdmin(), createGuardian()]);
+    const adjust = (deltaCents: number) =>
+      adjustCredit({
+        guardianId: guardian.guardianId,
+        deltaCents,
+        note: "Pavedimas",
+        adminUserId: admin.userId,
+      });
+
+    expect(await adjust(5000)).toEqual({ ok: true, value: null });
+    expect(await adjust(-6000)).toEqual({ ok: false, error: "would_go_negative" });
+    expect(await getBalanceCents(db, guardian.guardianId)).toBe(5000);
+    expect(await db.select().from(s.auditLog)).toHaveLength(1);
+  });
+
+  it("ends every session when a user is suspended and cannot suspend an admin", async () => {
+    const [admin, guardian] = await Promise.all([createAdmin(), createGuardian()]);
+    await db.insert(s.sessions).values({
+      userId: guardian.userId,
+      tokenHash: "hash",
+      expiresAt: hoursAfter(new Date(), 24),
+    });
+    expect(
+      await setUserSuspended({
+        userId: guardian.userId,
+        suspended: true,
+        adminUserId: admin.userId,
+      }),
+    ).toBe(true);
+    expect(await db.select().from(s.sessions)).toHaveLength(0);
+    expect(
+      await setUserSuspended({ userId: admin.userId, suspended: true, adminUserId: admin.userId }),
+    ).toBe(false);
+  });
+});
+
+describe("reminders, reports and rate limits", () => {
+  it("queues each reminder once, inside its window only", async () => {
+    const [guardian, tutor] = await Promise.all([
+      createGuardian({ creditCents: 5000 }),
+      createTutor(),
+    ]);
+    await bookLesson(bookingInput(guardian, tutor), NOW);
+    const count = async () =>
+      (await db.select().from(s.emailEvents).where(eq(s.emailEvents.template, "lesson_reminder")))
+        .length;
+
+    await queueDueReminders(hoursAfter(SLOT, -30));
+    expect(await count()).toBe(0);
+    await queueDueReminders(hoursAfter(SLOT, -23.5));
+    await queueDueReminders(hoursAfter(SLOT, -23.4));
+    expect(await count()).toBe(2);
+    await queueDueReminders(hoursAfter(SLOT, -0.75));
+    await queueDueReminders(hoursAfter(SLOT, -0.7));
+    expect(await count()).toBe(4);
+  });
+
+  it("reports lessons per week, tutor earnings and tutor activity", async () => {
+    const [guardian, tutor] = await Promise.all([
+      createGuardian({ creditCents: 9000 }),
+      createTutor(),
+    ]);
+    const booked = await bookLesson(bookingInput(guardian, tutor), NOW);
+    if (!booked.ok) throw new Error(booked.error);
+    const later = hoursAfter(SLOT, 2);
+    await closeLesson(
+      {
+        lessonId: booked.value.lessonId,
+        outcome: "completed",
+        actor: { userId: tutor.userId, isAdmin: false },
+      },
+      later,
+    );
+
+    const weeks = await lessonsPerWeek(later);
+    expect(weeks).toHaveLength(1);
+    expect(weeks[0]).toMatchObject({ booked: 1, delivered: 1 });
+    expect(weeks[0]?.week.toISOString().slice(0, 10)).toBe("2026-10-12");
+
+    const earnings = await listMonthlyEarnings(tutor.tutorProfileId);
+    expect(earnings).toHaveLength(1);
+    expect(earnings[0]).toMatchObject({ lessonCount: 1, payoutCents: 1800 });
+    expect(earnings[0]?.month.toISOString().slice(0, 7)).toBe("2026-10");
+
+    expect(await tutorActivity(later)).toEqual({ approved: 1, taughtRecently: 1 });
+    expect(await revenuePerMonth()).toEqual([]);
+  });
+
+  it("allows attempts up to the limit, then blocks until the window rolls over", async () => {
+    const at = new Date("2026-10-12T09:00:00Z");
+    const attempts = [];
+    for (let attempt = 0; attempt < 10; attempt += 1) {
+      attempts.push(await consumeRateLimit("login", "203.0.113.7", at));
+    }
+    expect(attempts.filter(Boolean)).toHaveLength(8);
+    expect(await consumeRateLimit("login", "203.0.113.8", at)).toBe(true);
+    expect(await consumeRateLimit("login", "203.0.113.7", hoursAfter(at, 0.3))).toBe(true);
+    const [row] = await db.select().from(s.rateLimits).limit(1);
+    expect(row?.key).not.toContain("203.0.113");
+  });
+});
+
+describe("university subjects", () => {
+  it("are stored at university level without school classes or exams", async () => {
+    const tutor = await createTutor();
+    const [university] = await db
+      .select({ id: s.subjects.id })
+      .from(s.subjects)
+      .where(eq(s.subjects.key, "university_mathematics"));
+    await replaceOffers(tutor.tutorProfileId, [
+      {
+        subjectId: tutor.subjectId,
+        minLevel: 5,
+        maxLevel: 12,
+        hourlyRateCents: 2400,
+        examTracks: ["vbe"],
+      },
+      {
+        subjectId: university!.id,
+        minLevel: 5,
+        maxLevel: 12,
+        hourlyRateCents: 3000,
+        examTracks: ["vbe"],
+      },
+    ]);
+    const offers = await listTutorOffers(tutor.tutorProfileId);
+    expect(offers.find((offer) => offer.subjectKey === "mathematics")).toMatchObject({
+      minLevel: 5,
+      maxLevel: 12,
+      examTracks: ["vbe"],
+    });
+    expect(offers.find((offer) => offer.subjectKey === "university_mathematics")).toMatchObject({
+      minLevel: 13,
+      maxLevel: 13,
+      examTracks: [],
+    });
+  });
+});

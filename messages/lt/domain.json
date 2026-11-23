@@ -1,0 +1,181 @@
+{
+  "subjects": {
+    "mathematics": "Matematika",
+    "lithuanian": "Lietuvių kalba ir literatūra",
+    "english": "Anglų kalba",
+    "physics": "Fizika",
+    "chemistry": "Chemija",
+    "biology": "Biologija",
+    "history": "Istorija",
+    "informatics": "Informatika",
+    "german": "Vokiečių kalba",
+    "french": "Prancūzų kalba",
+    "university_mathematics": "Aukštoji matematika",
+    "programming": "Programavimas"
+  },
+  "subjectsGenitive": {
+    "mathematics": "matematikos",
+    "lithuanian": "lietuvių kalbos ir literatūros",
+    "english": "anglų kalbos",
+    "physics": "fizikos",
+    "chemistry": "chemijos",
+    "biology": "biologijos",
+    "history": "istorijos",
+    "informatics": "informatikos",
+    "german": "vokiečių kalbos",
+    "french": "prancūzų kalbos",
+    "university_mathematics": "aukštosios matematikos",
+    "programming": "programavimo"
+  },
+  "subjectCategories": {
+    "school": "Mokykliniai dalykai",
+    "university": "Aukštosios mokyklos dalykai"
+  },
+  "level": "{level, select, 13 {Aukštoji mokykla} other {{level} klasė}}",
+  "levelShort": "{level, select, 13 {aukšt. m.} other {{level} kl.}}",
+  "levelRange": "{min, select, 13 {Aukštoji mokykla} other {{max, select, 13 {Nuo {min} klasės iki aukštosios mokyklos} other {{min}-{max} klasės}}}}",
+  "levelBands": {
+    "primary": "1-4 klasės",
+    "lower_secondary": "5-8 klasės",
+    "upper_secondary": "9-12 klasės",
+    "university": "Aukštoji mokykla"
+  },
+  "goals": {
+    "improve_grades": "Geresni pažymiai",
+    "catch_up": "Užpildyti žinių spragas",
+    "exam_nmpp": "Pasiruošti NMPP",
+    "exam_pupp": "Pasiruošti PUPP",
+    "exam_vbe": "Pasiruošti valstybiniam brandos egzaminui",
+    "exam_mbe": "Pasiruošti mokykliniam brandos egzaminui",
+    "university": "Aukštosios mokyklos kursas",
+    "other": "Kita"
+  },
+  "examTracks": {
+    "nmpp": "NMPP",
+    "pupp": "PUPP",
+    "vbe": "Valstybinis brandos egzaminas",
+    "mbe": "Mokyklinis brandos egzaminas"
+  },
+  "examTracksLong": {
+    "nmpp": "Nacionalinis mokinių pasiekimų patikrinimas (4 ir 8 klasės)",
+    "pupp": "Pagrindinio ugdymo pasiekimų patikrinimas (10 klasė)",
+    "vbe": "Valstybinis brandos egzaminas",
+    "mbe": "Mokyklinis brandos egzaminas"
+  },
+  "formats": {
+    "online": "Nuotoliu",
+    "in_person": "Gyvai",
+    "either": "Tinka ir nuotoliu, ir gyvai"
+  },
+  "scheduleSlots": {
+    "weekday_morning": "Darbo dienomis ryte (8-12 val.)",
+    "weekday_afternoon": "Darbo dienomis po pietų (12-17 val.)",
+    "weekday_evening": "Darbo dienomis vakare (17-21 val.)",
+    "weekend_morning": "Savaitgaliais ryte (9-13 val.)",
+    "weekend_afternoon": "Savaitgaliais po pietų (13-19 val.)"
+  },
+  "weekdays": {
+    "1": "Pirmadienis",
+    "2": "Antradienis",
+    "3": "Trečiadienis",
+    "4": "Ketvirtadienis",
+    "5": "Penktadienis",
+    "6": "Šeštadienis",
+    "7": "Sekmadienis"
+  },
+  "weekdaysShort": {
+    "1": "Pr",
+    "2": "An",
+    "3": "Tr",
+    "4": "Kt",
+    "5": "Pn",
+    "6": "Št",
+    "7": "Sk"
+  },
+  "languages": {
+    "lt": "lietuvių",
+    "en": "anglų",
+    "ru": "rusų",
+    "pl": "lenkų",
+    "de": "vokiečių",
+    "fr": "prancūzų"
+  },
+  "lessonStatus": {
+    "requested": "Laukia apmokėjimo",
+    "confirmed": "Patvirtinta",
+    "completed": "Įvyko",
+    "no_show": "Mokinys nedalyvavo",
+    "cancelled_by_guardian": "Atšaukė klientas",
+    "cancelled_by_tutor": "Atšaukė korepetitorius",
+    "cancelled_by_admin": "Atšaukė agentūra",
+    "expired": "Neapmokėta laiku"
+  },
+  "tutorStatus": {
+    "draft": "Juodraštis",
+    "pending": "Laukia peržiūros",
+    "approved": "Patvirtintas",
+    "rejected": "Atmestas",
+    "suspended": "Sustabdytas"
+  },
+  "requestStatus": {
+    "new": "Nauja",
+    "in_review": "Nagrinėjama",
+    "matched": "Parinktas korepetitorius",
+    "closed": "Uždaryta"
+  },
+  "paymentStatus": {
+    "pending": "Laukiama",
+    "succeeded": "Apmokėta",
+    "failed": "Nepavyko",
+    "expired": "Nebegalioja",
+    "partially_refunded": "Dalis grąžinta",
+    "refunded": "Grąžinta"
+  },
+  "reviewStatus": {
+    "pending": "Laukia peržiūros",
+    "published": "Paskelbtas",
+    "rejected": "Atmestas"
+  },
+  "roles": {
+    "guardian": "Klientas",
+    "student": "Mokinys",
+    "tutor": "Korepetitorius",
+    "admin": "Administratorius"
+  },
+  "userStatus": {
+    "active": "Aktyvus",
+    "suspended": "Sustabdytas",
+    "deleted": "Ištrintas"
+  },
+  "duration": "{minutes} min.",
+  "perHour": "{price} / val.",
+  "demoBadge": "Demonstracinis įrašas",
+  "portraitAlt": "Nuotraukos vieta. {name} inicialai.",
+  "levelRangeInline": "{min, select, 13 {aukštoji mokykla} other {{max, select, 13 {nuo {min} klasės iki aukštosios mokyklos} other {{min}-{max} klasės}}}}",
+  "chooseOption": "Pasirinkite",
+  "lessonOf": {
+    "mathematics": "Matematikos pamoka",
+    "lithuanian": "Lietuvių kalbos ir literatūros pamoka",
+    "english": "Anglų kalbos pamoka",
+    "physics": "Fizikos pamoka",
+    "chemistry": "Chemijos pamoka",
+    "biology": "Biologijos pamoka",
+    "history": "Istorijos pamoka",
+    "informatics": "Informatikos pamoka",
+    "german": "Vokiečių kalbos pamoka",
+    "french": "Prancūzų kalbos pamoka",
+    "university_mathematics": "Aukštosios matematikos pamoka",
+    "programming": "Programavimo pamoka"
+  },
+  "columns": {
+    "subject": "Dalykas",
+    "levels": "Klasės",
+    "exams": "Egzaminai ir patikrinimai",
+    "rate": "Kaina už 60 min.",
+    "when": "Laikas",
+    "parties": "Korepetitorius ir klientas",
+    "price": "Kaina",
+    "status": "Būsena"
+  },
+  "portraitPhotoAlt": "{name}, korepetitoriaus nuotrauka"
+}

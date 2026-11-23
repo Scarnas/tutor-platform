@@ -1,0 +1,713 @@
+{
+  "cta": {
+    "request": "Pateikti užklausą",
+    "browseTutors": "Peržiūrėti korepetitorius"
+  },
+  "home": {
+    "title": "Korepetitorius, su kuriuo mokytis smagu",
+    "lead": "Pasakykite dalyką, klasę ir kada galite. Parinksime patikrintą korepetitorių ir sutvarkysime rezervaciją bei mokėjimą.",
+    "steps": {
+      "title": "Nuo užklausos iki pirmosios pamokos",
+      "more": "Plačiau apie tai, kaip viskas vyksta",
+      "items": {
+        "request": {
+          "title": "Pateikiate užklausą",
+          "body": "Trumpoje formoje nurodote dalyką, klasę, tikslą ir jums tinkamą laiką."
+        },
+        "match": {
+          "title": "Parenkame korepetitorių",
+          "body": "Per {days} darbo dienas peržiūrime užklausą ir el. paštu atsiunčiame parinkto korepetitoriaus profilį."
+        },
+        "book": {
+          "title": "Pasirenkate laiką ir sumokate",
+          "body": "Korepetitoriaus kalendoriuje matote tik laisvą laiką. Pamoka patvirtinama iškart, kai ją apmokate."
+        },
+        "lesson": {
+          "title": "Vyksta pamoka",
+          "body": "Nuotoliu arba gyvai. Po pamokos paskyroje rasite korepetitoriaus pastabas ir namų darbus."
+        }
+      },
+      "lead": "Užklausa nieko nekainuoja. Visa kita sutvarkome mes."
+    },
+    "subjects": {
+      "title": "Dalykai, kurių mokome",
+      "lead": "Nuo pirmos klasės iki brandos egzaminų ir aukštosios mokyklos kursų. Pasirinkite dalyką ir pamatysite, kas jo moko.",
+      "all": "Visi dalykai ir lygiai",
+      "from": "nuo {price} / val."
+    },
+    "vetting": {
+      "title": "Kas gali būti TutorBase korepetitoriumi",
+      "paragraphs": {
+        "approval": "Korepetitoriaus profilis svetainėje atsiranda tik tada, kai jo paraišką peržiūri ir patvirtina agentūros darbuotojas. Iki tol jo nemato niekas.",
+        "contact": "Korepetitorių telefonų ir el. pašto adresų viešai neskelbiame. Iki pirmos rezervuotos pamokos visas bendravimas vyksta per TutorBase.",
+        "reviews": "Atsiliepimą gali parašyti tik šeima, kurios pamoka su tuo korepetitoriumi tikrai įvyko. Prieš paskelbdami kiekvieną atsiliepimą perskaitome."
+      },
+      "apply": "Norite mokyti patys? Tapkite korepetitoriumi",
+      "cards": {
+        "approval": "Kiekvieną korepetitorių patvirtiname",
+        "contact": "Jūsų kontaktai lieka saugūs",
+        "reviews": "Atsiliepimai tik po tikros pamokos"
+      }
+    },
+    "closing": {
+      "title": "Pradėkite nuo užklausos",
+      "body": "Užklausa nieko nekainuoja ir niekuo neįpareigoja. Atsakysime per {days} darbo dienas."
+    },
+    "facts": {
+      "label": "Ką įsipareigojame",
+      "vetted": {
+        "title": "Patvirtinti korepetitoriai",
+        "body": "Kiekvieną paraišką peržiūri agentūros darbuotojas."
+      },
+      "reply": {
+        "title": "Atsakymas per {days} darbo dienas",
+        "body": "Parinkto korepetitoriaus profilį atsiunčiame el. paštu."
+      },
+      "cancel": {
+        "title": "Nemokamas atšaukimas",
+        "body": "Likus bent {hours} val. iki pamokos grąžiname visą sumą."
+      },
+      "price": {
+        "title": "Pamoka nuo {price}",
+        "body": "Kainą nustato korepetitorius. Ji matoma profilyje."
+      }
+    },
+    "timetable": {
+      "title": "Kada vyksta pamokos",
+      "caption": "Valandos, kuriomis šiuo metu dirba bent vienas TutorBase korepetitorius. Laikas Lietuvos.",
+      "hour": "{hour} val.",
+      "count": "{count, plural, =0 {nėra} one {# korepetitorius} few {# korepetitoriai} other {# korepetitorių}}",
+      "legend": "Kiek korepetitorių dirba",
+      "legendOne": "1",
+      "legendTwo": "2",
+      "legendMore": "3 ir daugiau",
+      "note": "Tikslų laisvą laiką matysite pasirinkę korepetitorių.",
+      "empty": "Kai patvirtinsime pirmuosius korepetitorius, čia matysite jų darbo valandas."
+    },
+    "hero": {
+      "badge": "Nuo 1 klasės iki brandos egzaminų",
+      "points": {
+        "reply": "Atsakome per {days} darbo dienas",
+        "cancel": "Nemokamas atšaukimas likus {hours} val.",
+        "format": "Nuotoliu arba gyvai"
+      },
+      "photosLabel": "Mūsų korepetitoriai"
+    },
+    "tutors": {
+      "title": "Susipažinkite su korepetitoriais",
+      "lead": "Kiekvieno korepetitoriaus paraišką peržiūrėjo ir patvirtino agentūros darbuotojas. Pasirinkite patys arba leiskite parinkti mums.",
+      "all": "Visi korepetitoriai",
+      "carousel": "Korepetitoriai",
+      "about": "Apie mane",
+      "experience": "Patirtis",
+      "profile": "Visas profilis",
+      "profileOf": "Visas profilis: {name}",
+      "previous": "Ankstesnis korepetitorius",
+      "next": "Kitas korepetitorius",
+      "pause": "Sustabdyti slinkimą",
+      "play": "Paleisti slinkimą"
+    },
+    "reviews": {
+      "title": "Ką sako mokiniai ir tėvai",
+      "lead": "Atsiliepimus parašė mokiniai ir tėvai, su kuriais mūsų korepetitoriai dirbo.",
+      "tutor": "Korepetitorius: {name}",
+      "rating": "Įvertinimas {rating} iš 5",
+      "more": "Rodyti daugiau atsiliepimų",
+      "less": "Rodyti mažiau"
+    },
+    "schedule": {
+      "title": "Pamokos tada, kai jums patogu",
+      "lead": "Spalvotos valandos rodo, kada šiuo metu dirba mūsų korepetitoriai. Kuo ryškesnė spalva, tuo daugiau pasirinkimo."
+    },
+    "faq": {
+      "title": "Dažni klausimai",
+      "all": "Visi klausimai ir atsakymai"
+    }
+  },
+  "tutorCount": "{count, plural, =0 {korepetitorių kol kas nėra} one {# korepetitorius} few {# korepetitoriai} other {# korepetitorių}}",
+  "tutors": {
+    "title": "Korepetitoriai",
+    "lead": "Visi čia matomi korepetitoriai yra patvirtinti agentūros. Pamoką galite rezervuoti iškart arba pateikti užklausą, ir tinkamą parinksime mes.",
+    "subjectTitle": "{subject}: korepetitoriai",
+    "subjectLead": "Korepetitoriai, kurie moko šio dalyko. Jei nežinote, kurį rinktis, pateikite užklausą ir parinksime pagal klasę bei tikslą.",
+    "resultCount": "{count, plural, =0 {Pagal šiuos filtrus korepetitorių nerasta} one {Rastas # korepetitorius} few {Rasti # korepetitoriai} other {Rasta # korepetitorių}}",
+    "filters": {
+      "title": "Filtrai",
+      "subject": "Dalykas",
+      "level": "Klasė",
+      "format": "Pamokos forma",
+      "language": "Pamokos kalba",
+      "maxPrice": "Kaina už valandą",
+      "any": "Visi",
+      "anyFormat": "Nesvarbu",
+      "upTo": "iki {price}",
+      "apply": "Rodyti",
+      "clear": "Išvalyti filtrus"
+    },
+    "card": {
+      "from": "nuo {price} / val.",
+      "viewProfile": "Peržiūrėti profilį",
+      "viewProfileOf": "Peržiūrėti profilį: {name}",
+      "online": "Nuotoliu",
+      "inPerson": "Gyvai, {city}",
+      "teachesIn": "Moko šiomis kalbomis: {languages}",
+      "reviews": "{count, plural, one {# atsiliepimas} few {# atsiliepimai} other {# atsiliepimų}}",
+      "rating": "Įvertinimas {rating} iš 5"
+    },
+    "empty": {
+      "title": "Tokio korepetitoriaus šiuo metu neturime",
+      "body": "Pabandykite atsisakyti dalies filtrų arba pateikite užklausą. Tinkamo korepetitoriaus paieškosime ir tarp tų, kurių profiliai dar nepaskelbti.",
+      "noneTitle": "Korepetitorių profiliai dar nepaskelbti",
+      "noneBody": "Kai tik patvirtinsime pirmuosius korepetitorius, jie atsiras čia. Užklausą galite pateikti jau dabar."
+    }
+  },
+  "tutor": {
+    "about": "Apie korepetitorių",
+    "education": "Išsilavinimas ir patirtis",
+    "offers": "Dalykai ir kainos",
+    "offerColumns": {
+      "subject": "Dalykas",
+      "levels": "Klasės",
+      "exams": "Egzaminai ir patikrinimai",
+      "price": "Kaina už 60 min."
+    },
+    "noExams": "Nenurodyta",
+    "reviews": "Esminiai Atsiliepimai",
+    "reviewsEmptyTitle": "Atsiliepimų dar nėra",
+    "reviewsEmptyBody": "Atsiliepimą gali parašyti tik šeima, kurios pamoka su šiuo korepetitoriumi įvyko. Prieš paskelbdami jį perskaitome.",
+    "reviewDate": "Parašyta {date}",
+    "aside": {
+      "title": "Rezervacija",
+      "from": "nuo {price} už 60 min.",
+      "formats": "Pamokos forma",
+      "languages": "Pamokos kalba",
+      "book": "Rinktis pamokos laiką",
+      "contactNote": "Korepetitoriaus kontaktų neskelbiame. Vaizdo skambučio nuorodą arba susitikimo vietą matysite rezervavę pamoką."
+    },
+    "back": "Visi korepetitoriai",
+    "reviewRating": "Įvertinimas {rating} iš 5"
+  },
+  "subjects": {
+    "title": "Dalykai",
+    "lead": "Pasirinkite dalyką ir pamatysite, kas jo moko, kurioms klasėms ir už kiek.",
+    "from": "nuo {price} / val.",
+    "viewTutors": "{subject}: peržiūrėti korepetitorius",
+    "exams": {
+      "title": "Patikrinimai ir egzaminai, kuriems ruošiame",
+      "lead": "Užklausoje galite nurodyti, kad tikslas yra konkretus patikrinimas ar egzaminas. Tada parinksime korepetitorių, kuris tam ruošia."
+    },
+    "missing": {
+      "title": "Nerandate reikiamo dalyko?",
+      "body": "Parašykite mums. Jei turime tinkamą korepetitorių, kurio profilis dar nepaskelbtas, pasakysime iškart."
+    }
+  },
+  "faq": {
+    "title": "Dažniausiai užduodami klausimai",
+    "lead": "Jei atsakymo čia nėra, parašykite mums.",
+    "groups": {
+      "tutors": {
+        "title": "Korepetitoriai",
+        "items": {
+          "match": {
+            "q": "Kaip parenkate korepetitorių?",
+            "a": "Agentūros darbuotojas peržiūri jūsų užklausą ir ieško korepetitoriaus, kuris moko reikiamo dalyko toje klasėje, dirba jums tinkama forma ir turi laisvo laiko jūsų pažymėtu metu. Jei tikslas yra egzaminas ar patikrinimas, pirmenybė teikiama tiems, kurie jam ruošia."
+          },
+          "choose": {
+            "q": "Ar galiu korepetitorių pasirinkti pats?",
+            "a": "Taip. Korepetitorių sąraše matote visus patvirtintus profilius ir galite rezervuoti pamoką tiesiogiai, be užklausos."
+          },
+          "change": {
+            "q": "Ką daryti, jei korepetitorius netiko?",
+            "a": "Parašykite mums ir parinksime kitą. Jau rezervuotas pamokas galite atšaukti pagal įprastas atšaukimo sąlygas."
+          },
+          "contact": {
+            "q": "Kodėl nematau korepetitoriaus telefono?",
+            "a": "Korepetitorių kontaktų viešai neskelbiame. Vaizdo skambučio nuorodą arba susitikimo vietą pamatysite rezervavę pamoką."
+          }
+        }
+      },
+      "lessons": {
+        "title": "Pamokos ir mokėjimas",
+        "items": {
+          "online": {
+            "q": "Kaip vyksta nuotolinės pamokos?",
+            "a": "Vaizdo skambučiu. Nuorodą rasite pamokos puslapyje savo paskyroje, kai pamoka bus patvirtinta."
+          },
+          "length": {
+            "q": "Kiek trunka pamoka?",
+            "a": "Rezervuodami pasirenkate {durations} min. Kaina perskaičiuojama proporcingai valandos įkainiui."
+          },
+          "cancel": {
+            "q": "Kaip atšaukti arba perkelti pamoką?",
+            "a": "Paskyroje atidarykite pamoką ir pasirinkite atšaukti arba perkelti. Jei iki pamokos likę bent {hours} val., tai nemokama."
+          },
+          "tutorCancels": {
+            "q": "Kas bus, jei pamoką atšauks korepetitorius?",
+            "a": "Gausite laišką ir visą sumokėtą sumą: į kortelę, jei mokėjote kortele, arba į balansą."
+          }
+        }
+      },
+      "account": {
+        "title": "Paskyra ir duomenys",
+        "items": {
+          "student": {
+            "q": "Ar mokinys gali turėti savo paskyrą?",
+            "a": "Taip, nuo {age} metų. Tėvai arba globėjai savo paskyroje išsiunčia mokiniui kvietimą. Mokinys mato savo pamokas ir korepetitoriaus pastabas, bet rezervuoti ir mokėti negali."
+          },
+          "data": {
+            "q": "Kokius vaiko duomenis renkate?",
+            "a": "Vardą, klasę, gimimo metus ir, jei norite, pastabas apie mokymosi poreikius. Daugiau nieko. Duomenis galite bet kada atsisiųsti arba ištrinti paskyros nustatymuose."
+          },
+          "review": {
+            "q": "Kas gali parašyti atsiliepimą?",
+            "a": "Tik šeima, kurios pamoka su tuo korepetitoriumi įvyko. Prieš paskelbdami atsiliepimą jį perskaitome."
+          }
+        }
+      }
+    }
+  },
+  "contact": {
+    "cta": "Parašyti mums",
+    "title": "Kontaktai",
+    "lead": "Parašykite mums. Atsako žmogus, paprastai per {days} darbo dienas.",
+    "formTitle": "Žinutė",
+    "fields": {
+      "name": "Vardas ir pavardė",
+      "email": "El. paštas",
+      "message": "Žinutė"
+    },
+    "submit": "Siųsti žinutę",
+    "sentTitle": "Žinutė išsiųsta",
+    "sent": "Ačiū. Atsakysime jūsų nurodytu el. pašto adresu.",
+    "detailsTitle": "Rekvizitai",
+    "details": {
+      "name": "Įmonė",
+      "companyCode": "Įmonės kodas",
+      "vatCode": "PVM mokėtojo kodas",
+      "address": "Adresas",
+      "email": "El. paštas",
+      "phone": "Telefonas"
+    },
+    "detailsPending": "Įmonės rekvizitai ir kontaktai bus paskelbti prieš svetainei pradedant veikti.",
+    "requestTitle": "Ieškote korepetitoriaus?",
+    "requestBody": "Greičiausias kelias yra užklausa: joje iškart nurodote viską, ko mums reikia korepetitoriui parinkti."
+  },
+  "request": {
+    "title": "Užklausa korepetitoriui parinkti",
+    "lead": "Penki trumpi žingsniai. Užklausa nemokama ir niekuo neįpareigoja: jei parinktas korepetitorius netiks, pamokos rezervuoti nereikės.",
+    "progress": "{step} žingsnis iš {total}",
+    "next": "Toliau",
+    "back": "Atgal",
+    "submit": "Siųsti užklausą",
+    "steps": {
+      "subject": {
+        "legend": "Ko ir kurioje klasėje mokomasi?"
+      },
+      "goal": {
+        "legend": "Koks pamokų tikslas?"
+      },
+      "format": {
+        "legend": "Kaip turėtų vykti pamokos?"
+      },
+      "schedule": {
+        "legend": "Kada pamokos tiktų?",
+        "hint": "Pažymėkite visus tinkamus variantus. Tikslų laiką pasirinksite vėliau, korepetitoriaus kalendoriuje."
+      },
+      "contact": {
+        "legend": "Kaip su jumis susisiekti?"
+      }
+    },
+    "fields": {
+      "subject": "Dalykas",
+      "choose": "Pasirinkite",
+      "level": "Klasė arba lygis",
+      "message": "Ką dar turėtume žinoti?",
+      "messageHint": "Pavyzdžiui, kurios temos sunkiausios arba kada vyks egzaminas. Sveikatos ir kitų jautrių duomenų nerašykite.",
+      "city": "Miestas",
+      "cityHint": "Reikalingas tik gyvoms pamokoms.",
+      "contactName": "Jūsų vardas ir pavardė",
+      "contactNameHint": "Tėvų, globėjų arba pilnamečio mokinio.",
+      "contactEmail": "El. paštas",
+      "contactPhone": "Telefono numeris",
+      "privacyConsent": "Sutinku, kad TutorBase tvarkytų šiuos duomenis korepetitoriui parinkti, kaip aprašyta <privacy>privatumo politikoje</privacy>.",
+      "levelUniversity": "Šio dalyko mokome studentus, todėl klasės nurodyti nereikia."
+    },
+    "sent": {
+      "title": "Užklausą gavome",
+      "lead": "Patvirtinimą išsiuntėme jūsų nurodytu el. pašto adresu.",
+      "nextTitle": "Kas bus toliau",
+      "steps": {
+        "review": "Per {days} darbo dienas užklausą peržiūrės agentūros darbuotojas.",
+        "match": "El. paštu atsiųsime parinkto korepetitoriaus profilį ir nuorodą laikui pasirinkti.",
+        "account": "Pamokai rezervuoti reikės paskyros. Susikurkite ją tuo pačiu el. pašto adresu, ir užklausa atsiras joje pati."
+      },
+      "register": "Susikurti paskyrą",
+      "home": "Grįžti į pradžią"
+    }
+  },
+  "becomeTutor": {
+    "title": "Tapk korepetitoriumi",
+    "lead": "TutorBase parenka mokinius korepetitoriams, sutvarko rezervacijas, mokėjimus ir priminimus. Jums lieka pamokos.",
+    "processTitle": "Kaip vyksta atranka",
+    "process": {
+      "apply": {
+        "title": "Užpildote paraišką",
+        "body": "Nurodote dalykus, klases, pageidaujamą įkainį ir trumpai papasakojate apie savo patirtį."
+      },
+      "review": {
+        "title": "Paraišką peržiūrime",
+        "body": "Ją skaito agentūros darbuotojas. Jei trūks informacijos, susisieksime."
+      },
+      "publish": {
+        "title": "Profilis paskelbiamas",
+        "body": "Patvirtinus paraišką profilis atsiranda svetainėje, o klientai gali rezervuoti laiką jūsų grafike."
+      }
+    },
+    "termsTitle": "Ką verta žinoti",
+    "terms": {
+      "rate": "Kliento mokamą valandos kainą siūlote patys. Agentūrai lieka {commission} % kiekvienos pamokos kainos.",
+      "schedule": "Dirbate tik savo nurodytu laiku. Grafiką galite keisti bet kada.",
+      "contact": "Jūsų telefono ir el. pašto klientams nerodome. Vaizdo skambučio nuorodą jie pamato tik rezervavę pamoką.",
+      "cancel": "Jei pamoką atšaukiate jūs, klientui grąžinama visa suma."
+    },
+    "formTitle": "Paraiška",
+    "sections": {
+      "account": "Paskyra",
+      "teaching": "Ko ir kaip mokote",
+      "about": "Apie jus"
+    },
+    "fields": {
+      "subjects": "Dalykai",
+      "minLevel": "Žemiausia klasė",
+      "maxLevel": "Aukščiausia klasė",
+      "hourlyRate": "Pageidaujamas įkainis, eurais už valandą",
+      "hourlyRateHint": "Kaina, kurią mokės klientas. Vėliau kiekvienam dalykui galėsite nustatyti atskirą.",
+      "languages": "Kalbos, kuriomis galite vesti pamokas",
+      "formats": "Pamokų forma",
+      "city": "Miestas",
+      "cityHint": "Reikalingas, jei vedate gyvas pamokas.",
+      "education": "Išsilavinimas ir darbo patirtis",
+      "educationHint": "Ši informacija bus rodoma jūsų profilyje.",
+      "applicationNote": "Kodėl norite dirbti korepetitoriumi?",
+      "applicationNoteHint": "Mato tik agentūra. Papasakokite, su kokiais mokiniais dirbote ir kaip vedate pamokas.",
+      "levelsHint": "Klasės taikomos mokykliniams dalykams. Aukštosios matematikos ir programavimo mokote studentus, todėl jiems klasių nurodyti nereikia."
+    },
+    "submit": "Pateikti paraišką",
+    "submittedTitle": "Paraišką gavome",
+    "submitted": "Išsiuntėme laišką adresu {email}. Patvirtinkite jame el. paštą, kad galėtumėte prisijungti prie paskyros. Apie sprendimą dėl paraiškos pranešime atskiru laišku."
+  },
+  "howItWorks": {
+    "title": "Kaip tai veikia",
+    "lead": "Nuo pirmo laiško iki pamokos ir po jos. Kas ką daro, kiek tai trunka ir kas nutinka, jei planai pasikeičia.",
+    "sections": {
+      "request": {
+        "title": "Užklausa",
+        "paragraphs": {
+          "a": "Užklausos formoje nurodote dalyką, klasę, tikslą, pamokų formą ir laiką, kuris jums tinka. Paskyros tam nereikia.",
+          "b": "Jei jau žinote, kurio korepetitoriaus norite, užklausos galite ir nepildyti: korepetitorių sąraše pasirinkite profilį ir rezervuokite laiką tiesiogiai."
+        }
+      },
+      "match": {
+        "title": "Korepetitoriaus parinkimas",
+        "paragraphs": {
+          "a": "Užklausą per {days} darbo dienas peržiūri agentūros darbuotojas. Jis parenka korepetitorių, kuris moko to dalyko toje klasėje, dirba jums tinkama forma ir turi laisvo laiko jūsų pažymėtu metu.",
+          "b": "El. paštu gaunate korepetitoriaus profilį. Jei jis netinka, atsakote į laišką ir parenkame kitą."
+        }
+      },
+      "booking": {
+        "title": "Rezervacija ir mokėjimas",
+        "paragraphs": {
+          "a": "Rezervuoti gali paskyrą turintys tėvai, globėjai arba pilnametis mokinys. Korepetitoriaus kalendoriuje rodomas tik laisvas laikas, Lietuvos laiku.",
+          "b": "Pasirenkate pamokos trukmę ({durations} min.), laiką ir sumokate banko kortele arba iš paskyros balanso. Pamoka patvirtinama iškart, o jūs ir korepetitorius gaunate laišką su kalendoriaus įrašu.",
+          "c": "Neapmokėta rezervacija laiką laiko {hold} min. Po to jis vėl tampa laisvas kitiems."
+        }
+      },
+      "lesson": {
+        "title": "Pamoka",
+        "paragraphs": {
+          "a": "Nuotolinės pamokos vaizdo skambučio nuorodą rasite pamokos puslapyje paskyroje. Gyvos pamokos vietą suderinate su korepetitoriumi po rezervacijos.",
+          "b": "Likus {reminders} val. iki pamokos atsiunčiame priminimą. Po pamokos korepetitorius paskyroje palieka pastabas: kas nagrinėta ir ką verta pasikartoti."
+        }
+      },
+      "changes": {
+        "title": "Atšaukimas ir perkėlimas",
+        "paragraphs": {
+          "a": "Atšaukti arba perkelti pamoką nemokamai galite, jei iki jos pradžios likę bent {hours} val. Pinigai grįžta ten, iš kur mokėjote: į kortelę arba į balansą.",
+          "b": "Atšaukus vėliau, pamokos mokestis negrąžinamas. Jei pamoką atšaukia korepetitorius arba agentūra, visada grąžiname visą sumą."
+        }
+      },
+      "after": {
+        "title": "Po pamokos",
+        "paragraphs": {
+          "a": "Po įvykusios pamokos galite parašyti atsiliepimą. Prieš paskelbdami jį perskaitome: tikriname, ar jame nėra asmens duomenų ir įžeidimų, bet vertinimo nekeičiame."
+        }
+      }
+    }
+  },
+  "pricing": {
+    "title": "Kainos",
+    "lead": "Pamokos kainą nustato korepetitorius. Ji nurodyta jo profilyje ir rezervuojant nesikeičia. Užklausa, korepetitoriaus parinkimas ir paskyra nieko nekainuoja.",
+    "range": {
+      "title": "Kiek kainuoja pamoka",
+      "body": "Šiuo metu paskelbtų korepetitorių 60 min. pamoka kainuoja {range}. Kitos trukmės pamokos kaina skaičiuojama proporcingai.",
+      "empty": "Kai tik paskelbsime pirmuosius korepetitorius, čia matysite jų kainų ribas.",
+      "caption": "Pamokos kaina pagal trukmę",
+      "duration": "Trukmė",
+      "lowest": "Mažiausias įkainis",
+      "highest": "Didžiausias įkainis"
+    },
+    "payment": {
+      "title": "Kaip mokama",
+      "card": "Banko kortele rezervuojant pamoką. Mokėjimą apdoroja „Stripe“; kortelės duomenų TutorBase nemato ir nesaugo.",
+      "balance": "Iš paskyros balanso. Balansą papildote iš anksto ir pamokas rezervuojate be mokėjimo žingsnio.",
+      "receipt": "Po kiekvieno mokėjimo paskyroje ir el. paštu gaunate kvitą."
+    },
+    "welcome": {
+      "title": "Naujiems klientams",
+      "body": "Pirmoji pamoka nemokama (iki {cap} vertės), o kitoms {count} pamokoms taikoma {percent} % nuolaida. Nuolaida pritaikoma automatiškai rezervuojant.",
+      "note": "Nuolaidą dengia agentūra, korepetitorius gauna visą atlygį. Nuolaidos kodas ir naujo kliento nuolaida nesumuojami: taikoma didesnė."
+    },
+    "packages": {
+      "title": "Balanso papildymas",
+      "lead": "Papildžius balansą didesne suma, pridedame papildomų lėšų pamokoms.",
+      "pay": "Sumokate",
+      "receive": "Balansas pasipildo",
+      "bonus": "Papildomai",
+      "noBonus": "Nėra"
+    },
+    "cancellation": {
+      "title": "Atšaukimo sąlygos",
+      "free": "Likus bent {hours} val. iki pamokos: atšaukiate arba perkeliate nemokamai, grąžinama visa suma.",
+      "late": "Likus mažiau nei {hours} val.: grąžinama {refund} % pamokos kainos.",
+      "lateNone": "Likus mažiau nei {hours} val.: pamokos mokestis negrąžinamas.",
+      "tutor": "Jei atšaukia korepetitorius arba agentūra: visada grąžinama visa suma."
+    }
+  },
+  "legal": {
+    "privacy": {
+      "title": "Privatumo politika",
+      "intro": "Šioje politikoje paaiškiname, kokius asmens duomenis tvarkome, kokiais tikslais ir kiek laiko, kam juos perduodame ir kokias teises turite. Duomenis tvarkome pagal Bendrąjį duomenų apsaugos reglamentą (ES) 2016/679 (BDAR) ir Lietuvos Respublikos asmens duomenų teisinės apsaugos įstatymą.",
+      "sections": {
+        "controller": "Duomenų valdytojas",
+        "data": "Kokius duomenis tvarkome",
+        "purposes": "Tikslai ir teisiniai pagrindai",
+        "minors": "Nepilnamečių duomenys",
+        "retention": "Saugojimo terminai",
+        "processors": "Duomenų gavėjai ir sauga",
+        "rights": "Jūsų teisės"
+      },
+      "bodies": {
+        "controller": [
+          "Duomenų valdytojas – {entityName}, juridinio asmens kodas {companyCode}, adresas {address}, el. paštas {email}. Visais su asmens duomenimis susijusiais klausimais rašykite šiuo adresu.",
+          "Korepetitorius, gavęs kliento ir mokinio duomenis pamokoms vesti, juos tvarko kaip atskiras duomenų valdytojas ir pats atsako už duomenų apsaugos reikalavimų laikymąsi."
+        ],
+        "data": [
+          [
+            "Paskyros duomenys: vardas ir pavardė, el. pašto adresas, telefono numeris (jei jį pateikiate), slaptažodžio maiša (pats slaptažodis nesaugomas), kalbos nustatymai.",
+            "Mokinio duomenys, kuriuos pateikia klientas: vardas, gimimo metai, klasė, pastabos apie mokymąsi.",
+            "Užklausos duomenys: kontaktinis asmuo, el. paštas, telefonas, miestas, dalykas, pageidaujamas laikas ir žinutė.",
+            "Pamokų duomenys: rezervacijos, laikas, būsena, atšaukimai, korepetitoriaus pamokų ataskaitos ir namų darbai, atsiliepimai.",
+            "Mokėjimų duomenys: sumos, balanso operacijos, mokėjimų ir grąžinimų būsenos. Mokėjimo kortelės duomenis tvarko tik Stripe – mes jų negauname ir nesaugome.",
+            "Korepetitorių duomenys: vardas, pavardė, kontaktai, išsilavinimas, kalbos, patirtis, aprašymas, nuotrauka, miestas, įkainiai, darbo laikas, teisėto darbo su vaikais kodo galiojimo patikros data ir rezultatas.",
+            "Techniniai duomenys: prisijungimo sesijos ir slapukų pranešimo slapukai bei anoniminiai lankomumo įrašai, kurie nesiejami su paskyra ir kuriuose nesaugomas IP adresas."
+          ],
+          "Pastabose apie mokymąsi prašome nenurodyti sveikatos duomenų. Jei tokią informaciją vis dėlto pateikiate, nes ji svarbi pamokoms pritaikyti, ją tvarkome tik šiuo tikslu, remdamiesi jūsų aiškiu sutikimu, kurį galite bet kada atšaukti ištrindami pastabą."
+        ],
+        "purposes": [
+          [
+            "Paskyros sukūrimas ir administravimas, korepetitoriaus parinkimas, pamokų rezervavimas ir vykdymas, pranešimai apie pamokas – sutarties sudarymas ir vykdymas (BDAR 6 straipsnio 1 dalies b punktas).",
+            "Mokėjimai, pinigų grąžinimas, buhalterinė apskaita ir mokestinės prievolės, įskaitant ataskaitas Valstybinei mokesčių inspekcijai – teisinė prievolė (c punktas).",
+            "Korepetitorių paraiškų vertinimas ir teisėto darbo su vaikais kodo tikrinimas – sutarties sudarymas ir teisinė prievolė (b ir c punktai).",
+            "Svetainės saugumas, piktnaudžiavimo prevencija, teisinių reikalavimų gynimas ir anoniminė lankomumo statistika – teisėtas interesas (f punktas).",
+            "Atsiliepimų skelbimas – teisėtas interesas padėti klientams pasirinkti korepetitorių (f punktas).",
+            "Reklamos rezultatų matavimas per Meta Pixel (Facebook, Instagram) – sutikimas (a punktas), kurį galite bet kada atšaukti Slapukų politikos puslapyje.",
+            "Naujienlaiškių siuntimas, jei juos užsisakote – sutikimas (a punktas), kurį galite bet kada atšaukti.",
+            "Nepilnamečio mokinio duomenų tvarkymas – sutarties vykdymas ir tėvų ar globėjų sutikimas, kurį registruodamas pateikia klientas (a ir b punktai)."
+          ],
+          "Sprendimų, kurie jums sukeltų teisines pasekmes, vien automatizuotai nepriimame. Korepetitorių pasiūlymų sąrašą sistema sudaro automatiškai, tačiau galutinį pasirinkimą visada atlieka žmogus."
+        ],
+        "minors": [
+          "Svetainėje registruotis gali tik pilnamečiai. Nepilnamečio mokinio duomenis pateikia klientas – tėvas, globėjas ar kitas atstovas pagal įstatymą – ir patvirtina, kad turi teisę tai daryti. Šį patvirtinimą ir politikos redakciją, su kuria jis susijęs, saugome.",
+          "Pagal Lietuvos Respublikos asmens duomenų teisinės apsaugos įstatymo 6 straipsnį vaikas pats gali duoti sutikimą informacinės visuomenės paslaugoms nuo 14 metų, tačiau mes taikome griežtesnę taisyklę: mokinys iki {loginAge} metų savo prisijungimo neturi, o vyresnis jį gauna tik kliento kvietimu.",
+          "Nepilnamečių duomenų renkame tik tiek, kiek būtina pamokoms organizuoti, jų nenaudojame rinkodarai, reklamai ar profiliavimui ir neperduodame niekam, išskyrus pamokas vedantį korepetitorių ir šioje politikoje nurodytus duomenų tvarkytojus.",
+          "Klientas bet kada gali peržiūrėti, ištaisyti ar ištrinti mokinio duomenis paskyroje arba parašęs el. paštu {email}."
+        ],
+        "retention": [
+          [
+            "Paskyros, mokinių ir pamokų duomenys – kol paskyra aktyvi. Ištrynus paskyrą jie pašalinami, o atsarginėse kopijose išlieka ne ilgiau kaip 30 dienų.",
+            "Mokėjimų ir apskaitos dokumentai – 10 metų, kaip reikalauja mokesčių ir apskaitos teisės aktai.",
+            "Užklausos, kurios nevirto užsakymu – 12 mėnesių.",
+            "Atmestos korepetitorių paraiškos – 6 mėnesius.",
+            "Susirašinėjimas el. paštu – 3 metus nuo paskutinio laiško.",
+            "Prisijungimo sesija – {sessionDays} dienų; el. pašto patvirtinimo nuoroda – {verifyHours} valandas.",
+            "Anoniminiai lankomumo įrašai – {statsMonths} mėnesius."
+          ],
+          "Ilgiau duomenis saugome tik tada, kai jų reikia ginčui išspręsti arba kai to reikalauja teisės aktai."
+        ],
+        "processors": [
+          "Duomenis perduodame tik tiems, kuriems jie būtini paslaugoms teikti:",
+          [
+            "pamokas vedančiam korepetitoriui – pamokoms organizuoti ir vesti;",
+            "Stripe Payments Europe, Limited – mokėjimams kortelėmis apdoroti;",
+            "Resend – el. laiškams siųsti (duomenys tvarkomi Europos Sąjungos regione);",
+            "Hostinger – serverių ir el. pašto paslaugoms;",
+            "korepetitoriaus pasirinktos vaizdo skambučių priemonės teikėjui – nuotolinėms pamokoms.",
+            "Meta Platforms Ireland Limited – reklamos rezultatams matuoti per Meta Pixel, tik jums sutikus su reklamos slapukais (Meta šiuos duomenis tvarko ir savo tikslais kaip atskiras duomenų valdytojas, pagal savo privatumo politiką);"
+          ],
+          "Su duomenų tvarkytojais sudarytos duomenų tvarkymo sutartys. Jei duomenys perduodami už Europos ekonominės erdvės ribų, tai daroma taikant BDAR V skyriuje numatytas apsaugos priemones, pavyzdžiui, Europos Komisijos patvirtintas standartines sutarčių sąlygas.",
+          "Duomenis teikiame valstybės institucijoms, pavyzdžiui, Valstybinei mokesčių inspekcijai, kai to reikalauja teisės aktai. Asmens duomenų neparduodame.",
+          "Taikome tinkamas technines ir organizacines saugumo priemones: ryšys su Svetaine šifruojamas, slaptažodžiai saugomi tik maišos pavidalu, prieiga prie duomenų suteikiama tik tiems, kam jos reikia darbui."
+        ],
+        "rights": [
+          "Jūs turite teisę:",
+          [
+            "susipažinti su savo asmens duomenimis;",
+            "reikalauti ištaisyti netikslius duomenis;",
+            "reikalauti ištrinti duomenis;",
+            "apriboti duomenų tvarkymą;",
+            "gauti savo duomenis susistemintu formatu ir perduoti juos kitam valdytojui;",
+            "nesutikti, kad duomenys būtų tvarkomi remiantis teisėtu interesu;",
+            "bet kada atšaukti duotą sutikimą – tai neturi įtakos iki atšaukimo atlikto tvarkymo teisėtumui."
+          ],
+          "Savo duomenų kopiją galite atsisiųsti, o paskyrą ištrinti paskyros nustatymuose. Kitais atvejais rašykite el. paštu {email}; atsakysime ne vėliau kaip per vieną mėnesį. Prieš vykdydami prašymą galime paprašyti patvirtinti jūsų tapatybę.",
+          "Jei manote, kad jūsų duomenys tvarkomi pažeidžiant teisės aktus, galite pateikti skundą Valstybinei duomenų apsaugos inspekcijai (vdai.lrv.lt).",
+          "Šią politiką galime atnaujinti. Apie esminius pakeitimus informuosime el. paštu ir Svetainėje."
+        ]
+      }
+    },
+    "terms": {
+      "title": "Paslaugų teikimo taisyklės",
+      "intro": "Šios taisyklės nustato svetainės tutorbase.example naudojimo, korepetitorių pamokų užsakymo ir apmokėjimo sąlygas. Registruodamiesi, pateikdami užklausą ar užsakydami pamoką patvirtinate, kad su taisyklėmis susipažinote ir sutinkate jų laikytis.",
+      "sections": {
+        "parties": "Šalys ir sąvokos",
+        "service": "Paslaugos",
+        "accounts": "Paskyra ir nepilnamečiai mokiniai",
+        "booking": "Rezervacija ir apmokėjimas",
+        "cancellation": "Atšaukimas, sutarties atsisakymas ir pinigų grąžinimas",
+        "conduct": "Naudotojų pareigos",
+        "tutors": "Korepetitoriams taikomos sąlygos",
+        "liability": "Atsakomybė",
+        "disputes": "Ginčų sprendimas ir baigiamosios nuostatos"
+      },
+      "bodies": {
+        "parties": [
+          "Svetainę tutorbase.example (toliau – Svetainė) valdo {entityName}, juridinio asmens kodas {companyCode}, buveinės adresas {address}, el. paštas {email} (toliau – TutorBase).",
+          [
+            "Klientas – pilnametis veiksnus fizinis asmuo (mokinio tėvas, globėjas ar pats pilnametis mokinys), kuris Svetainėje pateikia užklausą ar užsako pamokas.",
+            "Mokinys – asmuo, kuriam teikiamos pamokos.",
+            "Korepetitorius – fizinis asmuo, savarankiškai, pagal individualią veiklą teikiantis mokymo paslaugas, kurio profilį TutorBase patvirtino Svetainėje.",
+            "Pamoka – korepetitoriaus teikiama mokymo paslauga, užsakyta per Svetainę."
+          ],
+          "TutorBase teikia tarpininkavimo paslaugas: padeda klientui rasti tinkamą korepetitorių, administruoja pamokų rezervacijas ir korepetitoriaus vardu priima apmokėjimą. Pamokas savo vardu teikia korepetitorius, kuris yra verslininkas. Pamokos sutartis tarp kliento ir korepetitoriaus sudaroma, kai pamoka apmokama ir patvirtinama Svetainėje.",
+          "Už pamokų turinį ir kokybę atsako korepetitorius. Už tarpininkavimą, rezervacijų administravimą, mokėjimų priėmimą ir pinigų grąžinimą pagal šias taisykles atsako TutorBase."
+        ],
+        "service": [
+          "Pamokos trunka {durations} minučių. Jos vyksta nuotoliniu būdu, per korepetitoriaus nurodytą vaizdo skambučių priemonę, arba gyvai, jei korepetitorius tokį formatą siūlo ir šalys sutaria dėl vietos.",
+          "Gavusi užklausą, TutorBase per {responseDays} darbo dienas pasiūlo klientui tinkamą korepetitorių. Pasiūlymai sudaromi pagal šiuos pagrindinius kriterijus: mokomas dalykas ir mokinio lygis, mokymosi tikslas (pavyzdžiui, pasirengimas egzaminui), korepetitoriaus laisvo laiko atitiktis kliento nurodytam laikui ir pamokų formatas, o gyvoms pamokoms – miestas. Korepetitoriai už aukštesnę vietą pasiūlymuose nemoka.",
+          "Prieš paskelbdama korepetitoriaus profilį, TutorBase įvertina jo paraišką, išsilavinimą, patirtį ir nuotrauką. TutorBase negarantuoja konkrečių mokymosi rezultatų, egzaminų įvertinimų ar priėmimo į mokymo įstaigas.",
+          "Gyvos pamokos vietą klientas ir korepetitorius suderina tarpusavyje. Jei mokinys nepilnametis, už jo atvykimą į pamoką ir grįžimą atsako klientas."
+        ],
+        "accounts": [
+          "Paskyrą susikurti ir sutartis sudaryti gali tik pilnametis veiksnus asmuo. Klientas atsako už tai, kad jo pateikta informacija būtų teisinga, o prisijungimo duomenys – saugomi ir neperduodami kitiems.",
+          "Mokinio, jaunesnio nei {loginAge} metų, profilį kuria ir tvarko klientas; toks mokinys savo prisijungimo neturi. Nuo {loginAge} metų mokinys gali gauti savo prisijungimą tik kliento kvietimu. Klientas lieka atsakingas už visas mokinio vardu užsakytas pamokas.",
+          "Pateikdamas nepilnamečio mokinio duomenis, klientas patvirtina, kad yra jo tėvas, globėjas ar kitas atstovas pagal įstatymą arba turi jų sutikimą.",
+          "Klientas gali bet kada ištrinti paskyrą. Tokiu atveju neįvykusios pamokos atšaukiamos šiose taisyklėse nustatyta tvarka, o nepanaudotas balansas grąžinamas pagal skyrių „Rezervacija ir apmokėjimas“."
+        ],
+        "booking": [
+          "Pamokos kaina nurodoma prie kiekvieno korepetitoriaus eurais, su visais taikomais mokesčiais. Klientas papildomo tarpininkavimo mokesčio nemoka: Tutoros atlygis išskaičiuojamas iš korepetitoriui tenkančios sumos.",
+          "Pamoką galima rezervuoti ne vėliau kaip likus {minLead} valandų iki jos pradžios ir ne anksčiau kaip prieš {maxAdvance} dienas. Reguliarių pamokų seriją galima užsakyti iš karto iki {seriesWeeks} savaičių.",
+          "Pamoka apmokama mokėjimo kortele per mokėjimų paslaugų teikėją Stripe arba iš kliento balanso. Mokant kortele, pasirinktas laikas rezervuojamas {holdMinutes} minučių; laiku neapmokėta rezervacija panaikinama.",
+          "Pamoka laikoma užsakyta, kai ji apmokėta ir patvirtinta. Jei apmokėtos pamokos patvirtinti nebeįmanoma, TutorBase grąžina visą sumokėtą sumą.",
+          "Klientas gali iš anksto papildyti balansą: {packages}. Balansas naudojamas tik pamokoms Svetainėje apmokėti. Kliento prašymu nepanaudota balanso dalis, už kurią sumokėta pinigais, grąžinama per 14 dienų; papildomai suteikti premijos kreditai pinigais negrąžinami.",
+          "Naujiems klientams taikomas vienkartinis pasiūlymas: {welcome}. Nuolaida vienai pamokai neviršija {maxDiscount}. Pasiūlymas taikomas vienai šeimai vieną kartą ir nesumuojamas su kitomis nuolaidomis – taikoma didesnė.",
+          "Apmokėjimą patvirtinantys dokumentai pateikiami kliento paskyroje."
+        ],
+        "cancellation": [
+          "Klientas gali nemokamai atšaukti ar perkelti pamoką, jei iki jos pradžios lieka ne mažiau kaip {freeHours} valandos.",
+          "Jei klientas pamoką atšaukia vėliau arba į ją neatvyksta, sumokama {lateFee} % pamokos kainos, nes rezervuoto laiko nebegalima pasiūlyti kitiems klientams.",
+          "Jei pamoką atšaukia korepetitorius arba TutorBase, klientui grąžinama visa sumokėta suma, o kliento pageidavimu TutorBase pasiūlo kitą laiką ar kitą korepetitorių.",
+          "Pinigai grąžinami tuo pačiu būdu, kuriuo buvo sumokėta: į balansą arba į mokėjimo kortelę. Į kortelę grąžinta suma klientą pasiekia per kelias darbo dienas, priklausomai nuo kortelę išdavusio banko.",
+          "Klientas, kuris yra vartotojas, turi teisę per 14 dienų nuo sutarties sudarymo jos atsisakyti nenurodydamas priežasties, apie tai pranešęs el. paštu {email}.",
+          "Užsakydamas pamoką, kuri vyks per šį 14 dienų laikotarpį, klientas aiškiai prašo pradėti teikti paslaugas anksčiau ir pripažįsta, kad visiškai suteikus pamoką teisės atsisakyti sutarties dėl jos neteks. Atsisakęs sutarties, klientas sumoka proporcingai už iki atsisakymo suteiktas pamokas.",
+          "Jei pamoka neįvyko arba vyko ne taip, kaip buvo sutarta, klientas apie tai praneša el. paštu {email} per 48 valandas po numatytos pamokos pradžios. TutorBase skundą išnagrinėja per 10 darbo dienų ir, jei jis pagrįstas, grąžina pinigus arba pasiūlo pamoką iš naujo."
+        ],
+        "conduct": [
+          "Per Svetainę sutartos pamokos apmokamos tik per Svetainę. Jei klientas su Tutoros pasiūlytu korepetitoriumi susitaria dėl pamokų ir mokėjimo aplenkdamas Svetainę, TutorBase gali sustabdyti kliento paskyrą ir panaikinti jam suteiktas nuolaidas.",
+          "Naudotojams draudžiama:",
+          [
+            "pateikti melagingą informaciją ar apsimesti kitu asmeniu;",
+            "įžeidinėti, persekioti ar kitaip netinkamai elgtis su kitais naudotojais;",
+            "be visų dalyvių sutikimo įrašyti pamokas;",
+            "trukdyti Svetainės veikimui ar automatizuotai rinkti joje esančius duomenis;",
+            "naudoti Svetainę neteisėtiems tikslams."
+          ],
+          "Atsiliepimai turi būti teisingi ir paremti asmenine patirtimi. TutorBase gali neskelbti atsiliepimo, kuriame yra asmens duomenų, įžeidimų ar akivaizdžiai neteisingos informacijos.",
+          "Pažeidus šias taisykles, TutorBase gali apriboti ar sustabdyti paskyrą, apie tai el. paštu pranešdama naudotojui ir nurodydama priežastį."
+        ],
+        "tutors": [
+          "Šis skyrius kartu su kitomis šių taisyklių nuostatomis sudaro Tutoros ir korepetitoriaus sutartį. Korepetitorius ją priima pateikdamas paraišką Svetainėje.",
+          "Korepetitorius teikia paslaugas savarankiškai, pagal individualios veiklos pažymą ar verslo liudijimą, o ne pagal darbo sutartį. Jis pats nustato savo laisvą laiką, mokymo metodus ir valandos įkainį (nuo {minRate} iki {maxRate}), pats deklaruoja pajamas ir moka mokesčius.",
+          "Korepetitorius privalo turėti galiojantį teisėto darbo su vaikais kodą (Lietuvos Respublikos vaiko teisių apsaugos pagrindų įstatymo 30 straipsnis) ir pateikti jį TutorBasei prieš pirmąją pamoką. TutorBase kodo galiojimą tikrina ne rečiau kaip kartą per kalendorinius metus; kodui nebegaliojant, korepetitoriaus profilis nedelsiant sustabdomas.",
+          "Korepetitorius įgalioja Tutorą jo vardu priimti klientų mokėjimus už pamokas. Tutoros atlygis sudaro {commission} % pamokos kainos, korepetitoriui tenka {tutorShare} %. Klientams taikomas nuolaidas finansuoja TutorBase, todėl korepetitoriaus dalis skaičiuojama nuo visos pamokos kainos. Už praėjusį kalendorinį mėnesį įvykusias pamokas korepetitoriui sumokama iki kito mėnesio 10 dienos. Už kliento atšauktas pamokas korepetitoriui nemokama.",
+          "Korepetitorius įsipareigoja:",
+          [
+            "vesti pamokas laiku, sąžiningai ir profesionaliai;",
+            "apie negalėjimą vesti pamokos pranešti kuo anksčiau, bet ne vėliau kaip prieš {freeHours} valandas, išskyrus nenugalimos jėgos atvejus;",
+            "klientų ir mokinių asmens duomenis naudoti tik pamokoms vesti, jų neperduoti kitiems ir ištrinti, kai jie nebereikalingi; šiuos duomenis korepetitorius tvarko kaip atskiras duomenų valdytojas;",
+            "neprašyti klientų rašyti ar keisti atsiliepimų ir kitaip netrukdyti atsiliepimų sistemai."
+          ],
+          "Per 12 mėnesių nuo pirmosios per Svetainę užsakytos pamokos su konkrečiu klientu ar mokiniu korepetitorius neturi teisės teikti jam pamokų ar priimti iš jo mokėjimų aplenkdamas Svetainę, siūlyti taip daryti ar naudoti per Svetainę gautus kontaktus kitais tikslais. Jei klientas pats pasiūlo bendradarbiauti tiesiogiai, korepetitorius nukreipia jį į Svetainę ir praneša apie tai TutorBasei. Šis draudimas netaikomas klientams, su kuriais korepetitorius dirbo prieš susipažindamas per Svetainę.",
+          "Kaltai pažeidęs ankstesnėje pastraipoje nustatytą draudimą, korepetitorius sumoka TutorBasei 300 eurų baudą už kiekvieną klientą, dėl kurio padarytas pažeidimas. Bauda yra iš anksto sutarti minimalūs Tutoros nuostoliai dėl negauto atlygio ir įskaitoma į nuostolių atlyginimą (Lietuvos Respublikos civilinio kodekso 6.73 straipsnis). Prieš reikalaudama baudos, TutorBase raštu praneša korepetitoriui apie pažeidimą ir suteikia 10 darbo dienų paaiškinimams pateikti.",
+          "Apie korepetitoriams taikomų sąlygų pakeitimus TutorBase praneša el. paštu ne vėliau kaip prieš 15 dienų; iki pakeitimų įsigaliojimo korepetitorius gali nutraukti sutartį. TutorBase gali apriboti ar sustabdyti korepetitoriaus profilį, ne vėliau kaip tuo pačiu metu raštu nurodydama priežastis, o nutraukti sutartį – pranešusi ne vėliau kaip prieš 30 dienų, išskyrus pakartotinių ar šiurkščių pažeidimų atvejus. Korepetitorius gali nutraukti sutartį bet kada, įvykdęs jau patvirtintas pamokas arba jas tinkamai atšaukęs. Skundus korepetitoriai teikia el. paštu {email}.",
+          "TutorBase kasmet teikia Valstybinei mokesčių inspekcijai teisės aktų nustatytus duomenis apie korepetitorių per Svetainę gautas pajamas ir apie pateiktus duomenis informuoja korepetitorių."
+        ],
+        "liability": [
+          "TutorBase atsako už tinkamą tarpininkavimo paslaugų teikimą, rezervacijų administravimą ir pinigų grąžinimą pagal šias taisykles. Už pamokų turinį, kokybę ir korepetitoriaus veiksmus pamokų metu atsako korepetitorius.",
+          "TutorBase neatsako už netiesioginius nuostolius, mokymosi rezultatus ir trečiųjų asmenų paslaugų (vaizdo skambučių, interneto ryšio, mokėjimų) sutrikimus, kurių ji negalėjo kontroliuoti.",
+          "Šiose taisyklėse nustatyti atsakomybės apribojimai netaikomi žalai, padarytai tyčia ar dėl didelio neatsargumo, žalai gyvybei ar sveikatai ir kitais atvejais, kai atsakomybę riboti draudžia imperatyviosios teisės normos, įskaitant vartotojų teisių apsaugos normas.",
+          "Šalis atleidžiama nuo atsakomybės, jei prievolių neįvykdė dėl nenugalimos jėgos (force majeure) aplinkybių, kaip nustatyta Lietuvos Respublikos civilinio kodekso 6.212 straipsnyje."
+        ],
+        "disputes": [
+          "Klausimus ir skundus siųskite el. paštu {email}. Atsakome ne vėliau kaip per 14 kalendorinių dienų.",
+          "Nepavykus ginčo išspręsti tiesiogiai, klientas, kuris yra vartotojas, turi teisę kreiptis į Valstybinę vartotojų teisių apsaugos tarnybą (vvtat.lrv.lt), kuri vartojimo ginčus nagrinėja ne teismo tvarka, arba į teismą.",
+          "Šioms taisyklėms taikoma Lietuvos Respublikos teisė. Tai neatima iš vartotojo apsaugos, kurią jam suteikia jo nuolatinės gyvenamosios vietos valstybės imperatyviosios teisės normos.",
+          "TutorBase gali keisti šias taisykles. Apie esminius pakeitimus registruoti naudotojai informuojami el. paštu ne vėliau kaip prieš 15 dienų iki jų įsigaliojimo. Pakeitimai netaikomi jau apmokėtoms pamokoms.",
+          "Jei kuri nors šių taisyklių nuostata pripažįstama negaliojančia, kitos nuostatos lieka galioti."
+        ]
+      }
+    },
+    "cookies": {
+      "title": "Slapukų politika",
+      "factsTitle": "Kokius slapukus naudojame",
+      "factsLead": "Tai faktinis šiuo metu svetainės naudojamų slapukų sąrašas. Būtinuosius slapukus naudojame visada, o Meta reklamos slapukus – tik jums sutikus.",
+      "statistics": "Svetainės lankomumą skaičiuojame patys ir anonimiškai: nenaudojame slapukų, nieko neįrašome į jūsų įrenginį, nesaugome IP adreso ir nesiejame apsilankymo su paskyra. Šie įrašai saugomi {months} mėn. Jei naršyklė siunčia „Do Not Track“ arba „Global Privacy Control“ signalą, apsilankymas neskaičiuojamas.",
+      "columns": {
+        "name": "Pavadinimas",
+        "purpose": "Paskirtis",
+        "duration": "Galiojimas"
+      },
+      "session": "Prisijungimas prie paskyros.",
+      "sessionDuration": "{days} d.",
+      "notice": "Įsimena jūsų pasirinkimą dėl slapukų.",
+      "noticeDuration": "{days} d.",
+      "sections": {
+        "manage": "Kaip valdyti slapukus",
+        "changes": "Politikos pakeitimai"
+      },
+      "bodies": {
+        "manage": [
+          "Būtinieji slapukai reikalingi, kad Svetainė veiktų, todėl sutikimo jiems neprašome. Reklamos slapukus (Meta Pixel) įrašome tik jums paspaudus „Sutinku“ slapukų pranešime. Pasirinkę „Tik būtinieji“, jokių duomenų Meta nesiunčiame.",
+          "Sutikimą galite bet kada atšaukti šiame puslapyje paspaudę „Keisti slapukų pasirinkimą“ – tuomet Meta slapukai ištrinami ir pranešimas parodomas iš naujo. Slapukus taip pat galite ištrinti arba užblokuoti naršyklės nustatymuose, tačiau be būtinųjų slapukų negalėsite prisijungti prie paskyros."
+        ],
+        "changes": [
+          "Jei pradėsime naudoti kitų rūšių slapukus, atnaujinsime šį sąrašą ir, kai to reikalauja teisės aktai, prieš juos įrašydami paprašysime jūsų sutikimo. Klausimus siųskite el. paštu {email}."
+        ]
+      },
+      "metaFbp": "Meta Pixel (Meta Platforms Ireland Limited): atpažįsta naršyklę, kad galėtume matuoti Facebook ir Instagram reklamos rezultatus. Įrašomas tik jums sutikus su reklamos slapukais.",
+      "metaFbc": "Meta Pixel: įsimena, kad į svetainę atėjote paspaudę Meta reklamą. Įrašomas tik jums sutikus su reklamos slapukais.",
+      "metaDuration": "{days} d.",
+      "changeChoice": "Keisti slapukų pasirinkimą"
+    },
+    "updated": "Redakcija galioja nuo {date}"
+  }
+}
