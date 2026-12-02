@@ -13,3 +13,8 @@ coverage
 tests/e2e/.auth
 backups
 tutor-import
+
+# Local AI-agent files
+AGENTS.md
+CLAUDE.md
+.claude/
